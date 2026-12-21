@@ -1,0 +1,100 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Hansen Chen//Stroke Bridge Seminar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Stroke Bridge Seminar
+X-WR-CALDESC:Dates of the Stroke Bridge Seminar series, hosted by Hansen Ch
+ en for Stroke.
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VEVENT
+UID:bridge-translational-perspectives-2026@stroke-bridge
+DTSTAMP:20261221T030920Z
+DTSTART;VALUE=DATE:20260312
+DTEND;VALUE=DATE:20260313
+SUMMARY:Stroke Bridge Seminar: Translational Perspectives in Stroke: Neuroi
+ mmune and Biological Mechanisms of Recovery and Cognitive Decline
+DESCRIPTION:With Marion Buckwalter\, MD\, PhD\, Stanford University\; Louis
+ e McCullough\, MD\, PhD\, UTHealth Houston\nMechanisms behind poststroke c
+ ognitive decline\, neuroimmune responses\, and the role of biological sex 
+ in recovery.\nRecording: https://www.youtube.com/watch?v=WB9ADSYICwA\nSeri
+ es: https://drhansenchen.github.io/stroke-bridge/
+URL:https://www.youtube.com/watch?v=WB9ADSYICwA
+END:VEVENT
+BEGIN:VEVENT
+UID:bridge-normobaric-oxygen-2026@stroke-bridge
+DTSTAMP:20261221T030920Z
+DTSTART;VALUE=DATE:20260526
+DTEND;VALUE=DATE:20260527
+SUMMARY:Stroke Bridge Seminar: Normobaric Oxygen in Stroke: From Experiment
+ al Insights to Clinical Perspectives
+DESCRIPTION:With Ke Jian “Jim” Liu\, PhD\, Stony Brook University\; Ane
+ esh B. Singhal\, MD\, Massachusetts General Hospital\, Harvard Medical Sch
+ ool\nThe mechanistic case that normobaric oxygen protects the blood-brain 
+ barrier in the acute window\, and the clinical case for a low-cost\, preho
+ spital-ready treatment.\nRecording: https://www.youtube.com/watch?v=pz9YaW
+ tM4qY\nSeries: https://drhansenchen.github.io/stroke-bridge/
+URL:https://www.youtube.com/watch?v=pz9YaWtM4qY
+END:VEVENT
+BEGIN:VEVENT
+UID:bridge-red-blood-cells-2026@stroke-bridge
+DTSTAMP:20261221T030920Z
+DTSTART;VALUE=DATE:20260730
+DTEND;VALUE=DATE:20260731
+SUMMARY:Stroke Bridge Seminar: Red Blood Cells in Stroke: Beyond Oxygen Del
+ ivery
+DESCRIPTION:With David J. Roh\, MD\, Columbia University Irving Medical Cen
+ ter\; Rachita Sumbria\, PhD\, Chapman University School of Pharmacy and Un
+ iversity of California\, Irvine\nLow hemoglobin and brain injury after int
+ racerebral hemorrhage\, and how aged red blood cells damage the cerebral m
+ icrovasculature.\nRecording: https://www.youtube.com/watch?v=i8RPe8MRmVY\n
+ Series: https://drhansenchen.github.io/stroke-bridge/
+URL:https://www.youtube.com/watch?v=i8RPe8MRmVY
+END:VEVENT
+BEGIN:VEVENT
+UID:bridge-microvascular-bbb-2026@stroke-bridge
+DTSTAMP:20261221T030920Z
+DTSTART;VALUE=DATE:20260827
+DTEND;VALUE=DATE:20260828
+SUMMARY:Stroke Bridge Seminar: Microvascular Dysfunction and Blood–Brain 
+ Barrier Breakdown in Stroke
+DESCRIPTION:With Yao Yao\, PhD\, University of South Florida\; Andy Shih\, 
+ PhD\, Seattle Children's Research Institute and University of Washington\n
+ Why reopening the artery is not the end of the story: basement membrane bi
+ ology\, capillary flow failure and pericytes after stroke.\nRecording: htt
+ ps://www.youtube.com/watch?v=ud99wXGZexY\nSeries: https://drhansenchen.git
+ hub.io/stroke-bridge/
+URL:https://www.youtube.com/watch?v=ud99wXGZexY
+END:VEVENT
+BEGIN:VEVENT
+UID:bridge-device-innovation-2026@stroke-bridge
+DTSTAMP:20261221T030920Z
+DTSTART;VALUE=DATE:20261006
+DTEND;VALUE=DATE:20261007
+SUMMARY:Stroke Bridge Seminar: Advancing Stroke Intervention: From Device I
+ nnovation to Clinical Practice
+DESCRIPTION:With Jeremy J. Heit\, MD\, PhD\, Stanford University\; Matthew 
+ J. Gounis\, PhD\, UMass Chan Medical School\nA neurointerventionalist and 
+ a device engineer on patient selection\, unmet needs in thrombectomy\, and
+  how new devices move from preclinical models to patients.\nRecording: htt
+ ps://www.youtube.com/watch?v=rtAVsI6Pjh0\nSeries: https://drhansenchen.git
+ hub.io/stroke-bridge/
+URL:https://www.youtube.com/watch?v=rtAVsI6Pjh0
+END:VEVENT
+BEGIN:VEVENT
+UID:bridge-cognitive-impairment-2027@stroke-bridge
+DTSTAMP:20261221T030920Z
+DTSTART:20270111T140000Z
+DTEND:20270111T150000Z
+SUMMARY:Stroke Bridge Seminar: Cognitive Impairment in Cerebrovascular Dise
+ ase: From Microvascular Injury to Clinical Outcomes
+DESCRIPTION:With Susanne J. van Veluw\, PhD\, University of Edinburgh and B
+ HF–UK DRI Centre for Vascular Dementia Research\; Eric E. Smith\, MD\, M
+ PH\, University of Calgary\nMechanistic and clinical perspectives on small
+  vessel injury and cognitive decline\, from imaging and neuropathology to 
+ risk\, prevention and future treatment.\nSeries: https://drhansenchen.gith
+ ub.io/stroke-bridge/
+URL:https://drhansenchen.github.io/stroke-bridge/
+END:VEVENT
+END:VCALENDAR

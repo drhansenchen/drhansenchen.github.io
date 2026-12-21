@@ -1,0 +1,907 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Blogging Stroke and Seminars</title>
+<meta name="description" content="Author interviews, conference reports, commentaries and the Stroke Bridge Seminar series by Hansen Chen, PhD, for Stroke, the American Heart Association/American Stroke Association journal.">
+<link rel="canonical" href="https://drhansenchen.github.io/stroke-bridge/">
+<meta property="og:url" content="https://drhansenchen.github.io/stroke-bridge/">
+<meta property="og:image" content="https://drhansenchen.github.io/stroke-bridge/thumb.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<link rel="alternate" type="text/calendar" href="stroke-bridge.ics" title="Stroke Bridge Seminar dates">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Interviews, reports and seminars for Stroke, by Hansen Chen">
+<meta property="og:description" content="43 author interviews, conference reports, commentaries and Stroke Bridge Seminars since May 2023, featuring 75 investigators.">
+<meta name="twitter:card" content="summary_large_image">
+<style>
+@font-face{font-family:"Instrument Sans";src:url("../fonts/InstrumentSans.ttf") format("truetype");font-weight:400 700;font-style:normal;font-display:swap}
+/* VOICE  a scientist's public archive: calm, exact, easy to search
+   IDEA   the Blogging Stroke masthead (crimson field, marker-yellow bar) as a journal-style index of every piece
+   PICTURE a true-time-scale strip from May 2023 to now, one lane per series, each mark a link to its entry
+   COLOUR white ground, ink #17141a, crimson #a3132e field, marker yellow #ffe03d, prussian #0b4f8a for TSR
+   TYPE   Instrument Sans throughout; titles are the same family, bold
+   LAYOUT laptop: crimson band with title and intro left, series key right, strip across; sticky search; year groups with hanging dates. Phone: title, strip, series, search, list */
+:root{color-scheme:light dark;
+--bg:light-dark(#ffffff,#131116);--ink:light-dark(#17141a,#f1edef);--muted:light-dark(#5d5862,#b5aeb7);
+--rule:light-dark(#e7e2e5,#2d2931);--rule2:light-dark(#c9c2c7,#4a444f);--chip:light-dark(#f3eef0,#221e26);
+--band:light-dark(#a3132e,#5e0d1e);--head:light-dark(#a3132e,#ff8093);--marker:#ffe03d;
+--blog:light-dark(#a3132e,#ff8093);--sem:light-dark(#7a5a00,#ffe03d);--tsr:light-dark(#0b4f8a,#8cc6ff);
+--blog-bg:light-dark(#a3132e,#c22a46);--tsr-bg:light-dark(#0b4f8a,#2f7cc4)}
+:root[data-theme=light]{color-scheme:light}
+:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:16px}
+@media(min-width:600px){html{scroll-padding-top:96px}}
+body{margin:0;background:var(--bg);color:var(--ink);font:16.5px/1.55 "Instrument Sans",system-ui,-apple-system,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;overflow-x:clip;-webkit-font-smoothing:antialiased}
+a{color:inherit}
+:focus-visible{outline:3px solid var(--marker);outline-offset:2px;border-radius:4px}
+.wrap{max-width:1180px;margin:0 auto;padding-inline:max(16px,4vw)}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+.top{background:var(--band);color:#fff}
+.site{display:flex;flex-wrap:wrap;justify-content:space-between;gap:4px 16px;padding-block:14px;font-size:15px;border-bottom:1px solid rgba(255,255,255,.22)}
+.site b{font-weight:700}
+.home{text-decoration:none}
+.site .who{opacity:.88}
+.site .short{display:none}
+@media(max-width:599px){.site .long{display:none}.site .short{display:inline}}
+.pages{display:flex;flex-wrap:wrap;gap:4px 20px}
+.pages a{text-decoration:none;opacity:.9}
+.pages a:hover{opacity:1;text-decoration:underline;text-underline-offset:4px}
+.pages a[aria-current=page]{opacity:1;font-weight:600;text-decoration:underline;text-decoration-thickness:2px;text-underline-offset:5px}
+.about{margin:0;padding:16px 18px;border:1px solid rgba(255,255,255,.26);border-radius:10px;font-size:15.5px;line-height:1.5;align-self:start}
+.about p{margin:0 0 10px}
+.about p:last-child{margin:0}
+@media(max-width:599px){.series .d{display:none}.series button{padding:10px 12px;row-gap:0}.series svg{grid-row:1;margin-top:3px}.head{gap:20px}.lede{font-size:16.5px}}
+.head{display:grid;grid-template-columns:minmax(0,1.35fr) minmax(0,1fr);gap:clamp(24px,4vw,56px);padding-block:clamp(26px,4vw,44px) 6px}
+h1{font-size:clamp(31px,4.3vw,48px);line-height:1.06;letter-spacing:-.02em;margin:0 0 16px;font-weight:700;text-wrap:balance}
+.lede{font-size:17.5px;margin:0 0 14px;max-width:58ch;color:rgba(255,255,255,.93)}
+.tally{margin:0;font-size:15.5px}
+.tally b{font-size:19px}
+.find{margin:20px 0 0;max-width:540px}
+.frow{display:flex;gap:8px}
+.find input{flex:1;min-width:0;font:inherit;font-size:16px;height:50px;padding:0 16px;border-radius:12px;border:0;background:#fff;color:#17141a}
+.find input::placeholder{color:#6b6470}
+.find button{font:inherit;font-weight:700;font-size:16px;height:50px;padding:0 20px;border-radius:12px;border:0;background:var(--marker);color:#17141a;cursor:pointer}
+.find input:focus-visible,.find button:focus-visible,.fl a:focus-visible{outline:3px solid #fff;outline-offset:2px}
+.fl{display:flex;flex-wrap:wrap;gap:6px 20px;margin:12px 0 0;font-size:15.5px}
+.fl a{color:#fff;font-weight:600;text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:4px}
+.fl a:hover{text-decoration-thickness:2px}
+.series{list-style:none;margin:0;padding:0;display:grid;gap:10px;align-content:start}
+.series button{all:unset;box-sizing:border-box;display:grid;grid-template-columns:20px minmax(0,1fr) auto;column-gap:10px;row-gap:2px;width:100%;padding:12px 14px;border-radius:10px;border:1px solid rgba(255,255,255,.24);cursor:pointer;color:#fff}
+.series button:hover{background:rgba(255,255,255,.1)}
+.series button[aria-pressed=true]{background:#fff;color:#17141a;border-color:#fff}
+.series svg{grid-row:1/3;margin-top:4px}
+.series .n{font-weight:700}
+.series .c{font-weight:700;font-variant-numeric:tabular-nums}
+.series .d{grid-column:2/4;font-size:14.5px;line-height:1.45;opacity:.9}
+.stripbox{padding-block:22px 18px}
+.fig{position:relative;height:140px}
+.fig>svg{position:absolute;inset:0;width:100%;height:100%;overflow:visible}
+.fig a{cursor:pointer;outline:none}
+.fig a:focus-visible .m,.fig a:hover .m{stroke:#fff;stroke-width:2.5}
+.fig .off{opacity:.2}
+.readout{margin:6px 0 0;font-size:14.5px;min-height:1.6em;color:rgba(255,255,255,.92)}
+.bar{background:var(--bg);border-bottom:1px solid var(--rule);z-index:5}
+@media(min-width:600px){.bar{position:sticky;top:0}}
+.barin{display:flex;flex-wrap:wrap;align-items:center;gap:10px 14px;padding-block:12px}
+#q{flex:1 1 300px;font:inherit;font-size:16px;min-height:46px;padding:10px 14px;border:1.5px solid var(--rule2);border-radius:10px;background:var(--bg);color:var(--ink)}
+#q:focus{border-color:var(--ink);outline:none;box-shadow:0 0 0 3px color-mix(in srgb,var(--marker) 70%,transparent)}
+.chips{display:flex;gap:8px;flex-wrap:wrap}
+.chips button{font:inherit;font-size:14.5px;min-height:42px;padding:8px 14px;border-radius:999px;border:1px solid var(--rule2);background:transparent;color:var(--ink);cursor:pointer;white-space:nowrap}
+.chips button span{color:var(--muted);font-variant-numeric:tabular-nums;margin-left:3px}
+.chips button[aria-pressed=true]{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+.chips button[aria-pressed=true] span{color:inherit;opacity:.75}
+@media(max-width:599px){.chips,.ctry{flex-wrap:nowrap;overflow-x:auto;margin-inline:calc(-1*max(16px,4vw));padding-inline:max(16px,4vw);scrollbar-width:none}.chips button,.ctry button{flex:none}}
+.count{margin:0;font-size:14.5px;color:var(--muted)}
+main{padding-bottom:56px}
+.yr{display:grid;grid-template-columns:120px minmax(0,1fr);gap:24px;border-top:2px solid var(--ink);margin-top:36px;padding-top:12px}
+.yr h2{margin:0;font-size:46px;line-height:1;letter-spacing:-.02em;font-weight:700;color:var(--head)}
+@media(max-width:720px){.yr{grid-template-columns:minmax(0,1fr);gap:6px}.yr h2{font-size:34px}}
+.entry{display:grid;grid-template-columns:74px minmax(0,1fr);gap:16px;padding:18px 12px;margin-inline:-12px;border-bottom:1px solid var(--rule);border-radius:10px}
+.items .entry:first-child{padding-top:6px}
+.items .entry:last-child{border-bottom:0}
+@media(max-width:520px){.entry{grid-template-columns:minmax(0,1fr);gap:2px}}
+.when{font-size:14.5px;font-weight:600;color:var(--muted);white-space:nowrap;font-variant-numeric:tabular-nums;padding-top:2px}
+.kind{display:flex;align-items:center;gap:9px;margin:0 0 4px;font-size:14px;font-weight:600;color:var(--s)}
+.mk{flex:none;display:inline-block}
+.s-blog{--s:var(--blog)}.s-seminar{--s:var(--sem)}.s-tsr{--s:var(--tsr)}
+.s-blog .mk{width:4px;height:14px;background:var(--blog);border-radius:1px}
+.s-seminar .mk{width:12px;height:12px;border-radius:50%;background:var(--marker);box-shadow:inset 0 0 0 1.5px var(--sem)}
+.s-tsr .mk{width:9px;height:9px;background:var(--tsr);transform:rotate(45deg);margin-inline:1px}
+h3{margin:0 0 6px;font-size:19.5px;line-height:1.3;font-weight:700;text-wrap:pretty}
+h3 a{text-decoration:none}
+h3 a:hover{text-decoration:underline;text-underline-offset:3px;text-decoration-thickness:1.5px}
+.sub{margin:-2px 0 6px;font-size:15px;color:var(--muted)}
+.ppl{list-style:none;margin:0 0 8px;padding:0;display:flex;flex-wrap:wrap;gap:3px 18px;font-size:15.5px}
+.ppl b{font-weight:600}
+.ppl span{color:var(--muted)}
+.ppl i{font-style:normal;color:var(--muted);font-size:14px}
+.sum{margin:0 0 8px;max-width:72ch}
+.paper,.also{margin:0 0 10px;font-size:14.5px;color:var(--muted);max-width:82ch;overflow-wrap:anywhere}
+.paper b,.also b{color:var(--ink);font-weight:600}
+.foot{display:flex;flex-wrap:wrap;align-items:center;gap:8px 10px}
+.go{display:inline-flex;align-items:center;min-height:42px;padding:8px 15px;border-radius:8px;font-size:14.5px;font-weight:600;text-decoration:none;white-space:nowrap}
+.s-blog .go{background:var(--blog-bg);color:#fff}
+.s-seminar .go{background:var(--marker);color:#17141a}
+.s-tsr .go{background:var(--tsr-bg);color:#fff}
+.go:hover{filter:brightness(1.08)}
+.seminar-actions{display:flex;flex-wrap:wrap;align-items:center;gap:8px 10px;flex:1 0 100%}
+.seminar-actions .go,.nfoot .nreg,.nfoot .nics,.seminar-link{display:inline-flex;justify-content:center;align-items:center;min-height:42px}
+.seminar-link{gap:7px;padding:8px 13px;font-size:14.5px;font-weight:600;text-decoration:none;color:var(--head);border:1px solid color-mix(in srgb,var(--head) 46%,var(--bg));border-radius:8px;line-height:1.35;text-align:center}
+.seminar-link svg{width:14px;height:14px;flex:none}
+.seminar-link:hover{background:color-mix(in srgb,var(--head) 8%,var(--bg));border-color:var(--head)}
+.seminar-link:focus-visible{outline:2px solid var(--head);outline-offset:3px}
+.nfoot .seminar-link{border-radius:999px}
+@media(max-width:520px){
+ .seminar-actions .go{flex:1 0 100%}
+ .seminar-actions .seminar-link,.nfoot>a{flex:1 0 auto;min-height:44px;max-width:100%}
+ .seminar-actions .seminar-link{font-size:14px;padding:8px 10px;gap:5px}
+ .nfoot .nics{flex-basis:100%;text-align:center}
+}
+@media(max-width:370px){.seminar-actions .seminar-link,.nfoot>a{flex-basis:100%}}
+.cp{font:inherit;font-size:14.5px;min-height:42px;padding:8px 13px;border-radius:8px;border:1px solid var(--rule2);background:transparent;color:var(--ink);cursor:pointer;white-space:nowrap}
+.cpx{font:inherit;font-size:13.5px;min-height:42px;padding:8px 10px;border-radius:8px;border:1px solid var(--rule2);background:var(--chip);color:var(--ink);width:min(100%,420px)}
+.tags{display:flex;flex-wrap:wrap;gap:6px}
+.tag{font:inherit;font-size:13.5px;min-height:36px;padding:6px 11px;border-radius:999px;border:0;background:var(--chip);color:var(--ink);cursor:pointer}
+.tag:hover{background:color-mix(in srgb,var(--marker) 45%,var(--chip))}
+mark{background:var(--marker);color:#17141a;border-radius:2px;padding:0 1px}
+.hit{animation:hit 2.4s ease-out}
+@keyframes hit{0%,25%{background:color-mix(in srgb,var(--marker) 55%,transparent)}100%{background:transparent}}
+@media(prefers-reduced-motion:reduce){.hit{animation:none;background:color-mix(in srgb,var(--marker) 30%,transparent)}}
+.empty{margin:40px 0;padding:24px;border:1px dashed var(--rule2);border-radius:12px;font-size:17px}
+.empty button{margin-top:12px}
+.thanks{padding-block:24px 4px}
+.tcard{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.7fr);gap:10px 44px;border-radius:16px;padding:22px clamp(18px,2.6vw,32px) 22px;background:color-mix(in srgb,var(--head) 6%,var(--bg));border:1px solid color-mix(in srgb,var(--head) 20%,transparent)}
+@media(max-width:899px){.tcard{grid-template-columns:minmax(0,1fr)}}
+.thanks h2{display:flex;align-items:center;gap:10px;margin:0 0 8px;font-size:clamp(23px,2.2vw,27px);line-height:1.15;font-weight:700;letter-spacing:-.01em;color:var(--head)}
+.heart{width:.95em;height:.95em;flex:none;fill:currentColor}
+.thanks p{margin:0 0 8px;font-size:15px;line-height:1.55}
+.thanks p:last-child{margin:0}
+.tlead p{font-size:17px;line-height:1.5;font-weight:500}
+.thanks b{font-weight:600}
+.tmap{padding-block:8px 30px}
+.thead{display:flex;flex-wrap:wrap;align-items:baseline;gap:4px 18px;border-top:2px solid var(--ink);padding-top:12px;margin-bottom:10px}
+.thead h2{margin:0;font-size:24px;line-height:1.2;font-weight:700;color:var(--head)}
+.thead p{margin:0;font-size:14.5px;color:var(--muted)}
+.tgrid{display:grid;grid-template-columns:minmax(0,260px) repeat(var(--ny),minmax(0,1fr)) 44px;align-items:center;column-gap:10px}
+.tgrid .hd{font-size:13.5px;font-weight:600;color:var(--muted);padding-block:6px;font-variant-numeric:tabular-nums}
+.tgrid .hd.n,.tgrid .tot{text-align:right}
+.tl-btn{all:unset;box-sizing:border-box;cursor:pointer;font-size:15px;font-weight:600;line-height:1.25;padding:8px 8px 8px 10px;border-radius:8px;min-height:40px;display:flex;align-items:center}
+.tl-btn:hover{background:var(--chip)}
+.tl-btn[aria-pressed=true]{background:var(--ink);color:var(--bg)}
+.tcell{display:flex;flex-wrap:wrap;gap:4px;padding-block:6px;border-bottom:1px solid var(--rule);min-height:40px;align-content:center}
+.tgrid .tl-btn,.tgrid .tot{border-bottom:1px solid var(--rule);border-radius:0}
+.tgrid .tl-btn[aria-pressed=true]{border-radius:8px}
+.tot{font-size:15px;font-weight:700;font-variant-numeric:tabular-nums;padding-block:10px}
+.u{display:block;width:16px;height:16px;border-radius:3px;text-decoration:none}
+.u.s-blog{background:var(--blog-bg)}
+.u.s-seminar{background:var(--marker);box-shadow:inset 0 0 0 1.5px var(--sem)}
+.u.s-tsr{background:var(--tsr-bg)}
+.u:hover,.u:focus-visible{outline:2px solid var(--ink);outline-offset:1px}
+.u.off{opacity:.18}
+@media(max-width:640px){.tgrid{grid-template-columns:repeat(var(--ny),minmax(0,1fr)) 34px;column-gap:6px}.tgrid .tl-btn{grid-column:1/-1;border-bottom:0;padding:10px 0 2px;min-height:0}.tgrid .tl-btn[aria-pressed=true]{padding:8px 10px}.tgrid .hd.lab{display:none}.u{width:14px;height:14px}}
+.rel{margin:2px 0 10px;font-size:14.5px}
+.rel b{font-weight:600;margin-right:6px}
+.rel a{display:block;color:var(--ink);text-decoration:none;padding:3px 0;line-height:1.35}
+.rel a:hover{text-decoration:underline;text-underline-offset:3px}
+.rel a span{color:var(--muted);white-space:nowrap;margin-right:8px;font-variant-numeric:tabular-nums}
+.purl{display:none}
+.cit{width:min(100%,640px);font:inherit;font-size:13.5px;line-height:1.4;padding:8px 10px;border-radius:8px;border:1px solid var(--rule2);background:var(--chip);color:var(--ink)}
+.pbtn{margin-left:auto}
+@media print{
+  @page{margin:14mm 13mm}
+  :root{color-scheme:light}
+  body{background:#fff;color:#000;font-size:10.5pt;line-height:1.4}
+  .top,footer{background:#fff !important;color:#000 !important}
+  .site{border-bottom:1px solid #999;padding-block:0 6px}
+  .head{display:block;padding-block:10px 4px}
+  h1{font-size:20pt;margin-bottom:6px}
+  .lede,.tally{color:#000}
+  .series,.about,.stripbox,.bar,.tmap,.rel,.foot,.also{display:none !important}
+  .find,.thanks summary{display:none !important}
+  .thanks{display:block;padding-block:8px 4px}.tcard{display:block !important;background:none !important;border:0 !important;padding:0 !important}.thanks h2{font-size:13pt;color:#000;margin-bottom:4px;gap:6px}.heart{fill:#a3132e}.thanks p,.tlead p{font-size:10pt;font-weight:400;line-height:1.4;max-width:none}
+  main{padding-bottom:0}
+  .yr{margin-top:14px;padding-top:6px;grid-template-columns:62px minmax(0,1fr);gap:10px;border-top:1.5pt solid #000}
+  .yr h2{font-size:18pt;color:#000}
+  .entry{grid-template-columns:52px minmax(0,1fr);gap:8px;padding:6px 0;margin:0;break-inside:avoid;border-bottom:.5pt solid #bbb}
+  .kind,.when,.ppl span,.ppl i,.paper,.sub,.by{color:#333 !important}
+  .by{font-size:9.5pt;margin:0 0 2px}
+  h3{font-size:11.5pt;margin-bottom:2px}
+  .ppl{font-size:9.5pt;gap:0 10px;margin-bottom:2px}
+  .sum{margin-bottom:2px}
+  .paper{font-size:9pt;margin-bottom:2px}
+  .purl{display:block;margin:0;font-size:9pt;color:#000;overflow-wrap:anywhere}
+  mark{background:none;color:inherit}
+  .hit{animation:none;background:none}
+  footer .wrap{display:block;padding-block:8px 0;border-top:1px solid #999}
+  footer nav a::after{content:" (" attr(href) ")";font-weight:400}
+}
+.nw{white-space:nowrap}
+.by{margin:0 0 8px;font-size:14.5px;line-height:1.4;color:var(--muted)}
+.tabs{display:inline-flex;border:1px solid var(--rule2);border-radius:10px;padding:3px;gap:3px}
+.tab{font:inherit;font-size:15px;font-weight:600;min-height:40px;padding:6px 16px;border:0;border-radius:8px;background:transparent;color:var(--ink);cursor:pointer}
+.tab[aria-pressed=true]{background:var(--ink);color:var(--bg)}
+.plink{color:inherit;text-decoration:underline;text-decoration-thickness:1.5px;text-underline-offset:3px}
+.people{padding-bottom:56px}
+.phead{display:flex;flex-wrap:wrap;align-items:baseline;gap:4px 16px;border-top:2px solid var(--ink);margin-top:36px;padding-top:12px}
+.phead h2{margin:0;font-size:24px;line-height:1.2;font-weight:700;color:var(--head)}
+.phead p{margin:0;color:var(--muted);font-size:15px}
+.ctry{display:flex;flex-wrap:wrap;gap:6px;margin:14px 0 4px}
+.ctry button{font:inherit;font-size:14px;min-height:38px;padding:6px 12px;border-radius:999px;border:1px solid var(--rule2);background:transparent;color:var(--ink);cursor:pointer}
+.ctry button span{color:var(--muted);margin-left:4px;font-variant-numeric:tabular-nums}
+.ctry button[aria-pressed=true]{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+.ctry button[aria-pressed=true] span{color:inherit;opacity:.75}
+@media(max-width:599px){.people .ctry{flex-wrap:nowrap}}
+.az{display:flex;flex-wrap:wrap;gap:2px;margin:8px 0 2px}
+.az button{font:inherit;font-weight:600;font-size:14.5px;min-width:34px;min-height:38px;border:0;border-radius:6px;background:transparent;color:var(--ink);cursor:pointer}
+.az button:hover{background:var(--chip)}
+.pgrid{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,320px),1fr));column-gap:32px}
+.letter{grid-column:1/-1;margin:20px 0 0;padding-bottom:4px;font-size:22px;font-weight:700;color:var(--head);border-bottom:1px solid var(--rule)}
+.person{padding:12px 0;border-bottom:1px solid var(--rule)}
+.person h3{margin:0;font-size:17px;font-weight:700;line-height:1.3}
+.person .n{font-size:13px;font-weight:600;color:var(--muted);margin-left:8px;white-space:nowrap}
+.person .pa{margin:2px 0 6px;font-size:14.5px;color:var(--muted)}
+.person ul{list-style:none;margin:0;padding:0}
+.person li a{display:block;padding:3px 0;font-size:14.5px;line-height:1.35;text-decoration:none}
+.person li a:hover{text-decoration:underline;text-underline-offset:3px}
+.person li span{color:var(--muted);white-space:nowrap;margin-right:8px;font-variant-numeric:tabular-nums}
+@media print{.tabs{display:none !important}}
+footer{background:var(--band);color:#fff;font-size:15px}
+footer .wrap{display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,1fr);gap:16px 40px;padding-block:28px 34px}
+@media(max-width:720px){.head,footer .wrap{grid-template-columns:minmax(0,1fr)}}
+footer p{margin:0 0 8px}
+footer nav{display:flex;flex-wrap:wrap;gap:8px 18px}
+footer nav a{font-weight:600;text-underline-offset:3px}
+footer small{font-size:14px;opacity:.9}
+/* next session */
+.next{margin-top:22px}
+.ncard{border:1px solid var(--rule2);border-radius:14px;padding:18px 20px;display:grid;gap:4px 22px;grid-template-columns:1fr;background:var(--chip)}
+@media(min-width:760px){.ncard{grid-template-columns:170px 1fr;padding:22px 24px}}
+.ncard .nlab{font-size:13px;letter-spacing:.06em;text-transform:uppercase;color:var(--muted);font-weight:600}
+.ncard .nwhen{font-weight:700;font-size:17.5px;display:flex;align-items:baseline;gap:8px;line-height:1.35}
+.ntimes{margin:8px 0 6px 19px;display:grid;gap:3px;font-size:14px;line-height:1.45;color:var(--muted);font-variant-numeric:tabular-nums}
+.ntimes span{white-space:nowrap}
+.ntimes span:first-child{font-weight:650;color:var(--ink)}
+@media(max-width:759px){.ntimes{display:flex;flex-wrap:wrap;gap:3px 16px;margin:4px 0 12px 0}}
+.ncard .nwhen i{width:11px;height:11px;border-radius:50%;background:var(--marker);border:1.5px solid var(--sem);flex:none;position:relative;top:-1px}
+.ncard h2{margin:2px 0 6px;font-size:21px;line-height:1.3}
+.ncard .nppl{margin:0 0 8px;padding:0;list-style:none;color:var(--muted);font-size:15px}
+.ncard .nppl b{color:var(--ink);font-weight:600}
+.ncard .nsum{margin:0 0 12px}
+.nfoot{display:flex;flex-wrap:wrap;gap:8px;align-items:center}
+.nreg{display:inline-block;background:var(--band);color:#fff;text-decoration:none;font-weight:600;padding:9px 16px;border-radius:999px;font-size:15px}
+.nreg:hover{filter:brightness(1.1)}
+.nics{display:inline-block;border:1px solid var(--rule2);border-radius:999px;padding:8px 14px;font-size:14px;text-decoration:none;color:var(--ink)}
+.nics:hover{background:var(--bg)}
+.nwait{color:var(--muted);font-size:15px;margin:6px 0 0}
+.nalso{margin-top:14px;padding-top:12px;border-top:1px solid var(--rule2)}
+.nalso ul{margin:6px 0 0;padding:0;list-style:none;font-size:15px;color:var(--muted)}
+.nalso li{margin:3px 0}
+.nalso .seminar-link{margin:4px 0 4px 10px}
+.nalso li b{color:var(--ink);font-weight:600}
+</style>
+</head>
+<body>
+<header class="top">
+  <div class="wrap site"><b>Hansen Chen, PhD</b><span class="who long">Instructor, Department of Neurosurgery, Stanford University School of Medicine</span><span class="who short">Stanford Neurosurgery</span></div>
+  <div class="wrap head">
+    <div>
+      <h1>Interviews, reports and seminars for <i>Stroke</i></h1>
+      <p class="lede">My work for <i>Stroke</i>, the American Heart Association/American Stroke Association journal: author interviews, conference reports and commentaries on Blogging Stroke, and the Stroke Bridge Seminar series I host. Every entry links to the original article or recording.</p>
+      <p class="tally"><b>43</b> pieces since May 2023, featuring <a class="plink" href="#people"><b>75</b> investigators</a> from <b>55</b> institutions in <b>15</b> countries.</p>
+      <form class="find" id="find" role="search"><label for="fq" class="sr">Find a guest or topic</label><div class="frow"><input id="fq" type="search" placeholder="Find a guest or topic" autocomplete="off" spellcheck="false" enterkeyhint="search"><button type="submit">Search</button></div><p class="fl"><a href="#pieces" id="fall">Browse all pieces</a><a href="#people">Investigators A to Z</a></p></form>
+    </div>
+    <ul class="series" aria-label="Filter by series"><li><button type="button" data-f="blog" aria-pressed="false"><svg width="20" height="18" viewBox="0 0 20 18" aria-hidden="true"><rect x="8" y="1" width="4" height="16" rx="1" fill="currentColor"/></svg><span class="n">Blogging Stroke</span><span class="c">38</span><span class="d">Contributor to the blog of the journal <i>Stroke</i> since 2023, and curator of its Translational Hub interviews.</span></button></li><li><button type="button" data-f="seminar" aria-pressed="false"><svg width="20" height="18" viewBox="0 0 20 18" aria-hidden="true"><circle cx="10" cy="9" r="7" fill="#ffe03d" stroke="currentColor" stroke-width="1.5"/></svg><span class="n">Stroke Bridge Seminar</span><span class="c">5</span><span class="d">Founder and host of the live seminar series presented by <i>Stroke</i>, launched in March 2026.</span></button></li></ul>
+  </div>
+  <div class="wrap stripbox">
+    <div class="fig" id="strip"><svg id="sv" role="group" aria-label="Every piece on a timeline from 2023 to 2026: Blogging Stroke posts in the top lane, seminars in the bottom lane"></svg></div>
+    <p class="readout" id="readout" aria-live="polite">Each mark is one piece, placed by date. Select a mark to jump to it.</p>
+  </div>
+</header>
+<section class="wrap next" id="next" hidden aria-labelledby="next-h"></section>
+<section class="wrap thanks" aria-labelledby="thanks-h"><div class="tcard"><div class="tlead"><h2 id="thanks-h"><svg class="heart" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12 21C12 21 2.5 15 2.5 8.75C2.5 5.6 4.9 3.5 7.6 3.5C9.5 3.5 11.1 4.6 12 6.2C12.9 4.6 14.5 3.5 16.4 3.5C19.1 3.5 21.5 5.6 21.5 8.75C21.5 15 12 21 12 21Z"/></svg>Thank you</h2><p>Thank you to everyone who joined me for an interview or seminar, and to the researchers whose work I covered at conferences. I’m grateful for the time and expertise you shared.</p></div><div class="tmore"><p>I am grateful to the <i>Stroke</i> Digital Strategies Editors, <b>Dr.&nbsp;Karen D. Orjuela</b>, <b>Dr.&nbsp;Sarah Y. Song</b> and <b>Dr.&nbsp;Shlee S. Song</b>, for reviewing and editing my Blogging Stroke posts; to <b>Rebecca Seastrong</b> and <b>Erinn Cain</b> for their editorial and technical support of the blog and the Stroke Bridge Seminar; and to the <i>Stroke</i> editorial team, including <b>Dr.&nbsp;Johannes Boltze</b> and <b>Dr.&nbsp;Miguel <span class="nw">Perez-Pinzon</span></b>, for their guidance in developing the seminar series.</p><p>I am also deeply grateful to <b>Dr.&nbsp;Gary K. Steinberg</b>, <b>Dr.&nbsp;Tonya Bliss</b>, and the late <b>Dr.&nbsp;Michelle Cheng</b> for their mentorship, encouragement, and continued inspiration.</p></div></div></section>
+<section class="wrap tmap" id="tmap" hidden aria-labelledby="tmap-h">
+  <div class="thead"><h2 id="tmap-h">Topics at a glance</h2><p>Each square is one piece, placed by year. Select a topic to show only its pieces; select a square to jump to it.</p></div>
+  <div class="tgrid" id="tgrid"></div>
+</section>
+<div id="bartop"></div>
+<div class="bar">
+  <div class="wrap barin">
+    <div class="tabs" role="group" aria-label="View"><button type="button" class="tab" data-view="pieces" aria-pressed="true">Pieces</button><button type="button" class="tab" data-view="people" aria-pressed="false">People</button></div>
+    <label for="q" class="sr">Search by name, institution or topic</label>
+    <input id="q" type="search" placeholder="Search a name or topic" autocomplete="off" spellcheck="false">
+    <div class="chips" role="group" aria-label="Series"><button type="button" data-f="all" aria-pressed="true">All<span>43</span></button><button type="button" data-f="blog" aria-pressed="false">Blogging Stroke<span>38</span></button><button type="button" data-f="seminar" aria-pressed="false">Stroke Bridge Seminar<span>5</span></button></div>
+    <p class="count" id="count" aria-live="polite"></p>
+    <button type="button" class="cp pbtn" id="printbtn" hidden>Print or save as PDF</button>
+  </div>
+</div>
+
+<main class="wrap" id="list"></main>
+<section class="wrap people" id="people" hidden aria-label="People"></section>
+
+<footer>
+  <div class="wrap">
+    <div>
+      <p><b>Hansen Chen, PhD</b>, Department of Neurosurgery, Stanford University School of Medicine</p>
+      <nav aria-label="Profiles"><a href="https://profiles.stanford.edu/hansen-chen">Stanford Profiles</a><a href="https://orcid.org/0000-0001-9506-6894">ORCID</a><a href="https://x.com/Chenhsbbb">X @Chenhsbbb</a></nav>
+    </div>
+    <div>
+      <p><small>This is a personal academic website maintained by Hansen Chen. The views and summaries expressed here are his own and do not necessarily reflect those of <i>Stroke</i>, the American Heart Association, or Stanford University.</small></p>
+      <p><small>The summaries here are my own. Articles and recordings stay with their publishers: AHA Journals and the American Heart Association's YouTube channel.</small></p>
+      <p><small>Updated December 2026.</small></p>
+    </div>
+  </div>
+</footer>
+
+<script type="application/json" id="data">{"series": {"blog": {"name": "Blogging Stroke", "go": "Read on Blogging Stroke", "shape": "bar", "mark": "#ffffff"}, "seminar": {"name": "Stroke Bridge Seminar", "go": "Watch on YouTube", "shape": "dot", "mark": "#ffe03d"}}, "isc": true, "map": true, "people": true, "themes": ["Blood-brain barrier and microvessels", "Neuroinflammation and immunity", "Thrombectomy and devices", "Thrombolysis", "Neuroprotection", "Recovery, rehabilitation and cell therapy", "Cognitive impairment and aging", "Brain hemorrhage", "Red blood cells", "Sex differences", "Risk factors and prevention", "Clinical trials", "Moyamoya disease", "Neuromodulation"], "entries": [{"series": "seminar", "kind": "Stroke Bridge Seminar", "slug": "bridge-cognitive-impairment-2027", "date": "2027-01-11", "time": "09:00", "tz": "America/New_York", "title": "Cognitive Impairment in Cerebrovascular Disease: From Microvascular Injury to Clinical Outcomes", "subtitle": "", "url": "", "register": "https://heart.zoom.us/webinar/register/WN_TpHlNEljRPaPQWr4V-8dCA", "people": [{"name": "Susanne J. van Veluw, PhD", "affil": "University of Edinburgh and BHF–UK DRI Centre for Vascular Dementia Research", "role": "", "inst": "University of Edinburgh", "country": "United Kingdom"}, {"name": "Eric E. Smith, MD, MPH", "affil": "University of Calgary", "role": "", "inst": "University of Calgary", "country": "Canada"}], "mentions": [], "paper": "", "summary": "Mechanistic and clinical perspectives on small vessel injury and cognitive decline, from imaging and neuropathology to risk, prevention and future treatment.", "tags": ["Cognitive impairment", "Small vessel disease"], "by": "Organized and hosted by Hansen Chen", "themes": ["Cognitive impairment and aging", "Blood-brain barrier and microvessels"], "durationMinutes": 60, "announcement": "https://doi.org/10.1161/blog.20261216.560779"}, {"series": "seminar", "kind": "Stroke Bridge Seminar", "mentions": [], "paper": "", "subtitle": "", "slug": "bridge-device-innovation-2026", "date": "2026-10-06", "minutes": 63, "title": "Advancing Stroke Intervention: From Device Innovation to Clinical Practice", "url": "https://www.youtube.com/watch?v=rtAVsI6Pjh0", "people": [{"name": "Jeremy J. Heit, MD, PhD", "affil": "Stanford University", "role": "", "inst": "Stanford University", "country": "United States"}, {"name": "Matthew J. Gounis, PhD", "affil": "UMass Chan Medical School", "role": "", "inst": "UMass Chan Medical School", "country": "United States"}], "summary": "A neurointerventionalist and a device engineer on patient selection, unmet needs in thrombectomy, and how new devices move from preclinical models to patients.", "tags": ["Devices", "Thrombectomy"], "by": "Organized and hosted by Hansen Chen", "themes": ["Thrombectomy and devices"], "announcement": "https://doi.org/10.1161/blog.20260929.303167"}, {"series": "seminar", "kind": "Stroke Bridge Seminar", "mentions": [], "paper": "", "subtitle": "", "slug": "bridge-microvascular-bbb-2026", "date": "2026-08-27", "minutes": 62, "title": "Microvascular Dysfunction and Blood–Brain Barrier Breakdown in Stroke", "url": "https://www.youtube.com/watch?v=ud99wXGZexY", "people": [{"name": "Yao Yao, PhD", "affil": "University of South Florida", "role": "", "inst": "University of South Florida", "country": "United States"}, {"name": "Andy Shih, PhD", "affil": "Seattle Children's Research Institute and University of Washington", "role": "", "inst": "Seattle Children's Research Institute", "country": "United States"}], "summary": "Why reopening the artery is not the end of the story: basement membrane biology, capillary flow failure and pericytes after stroke.", "tags": ["Microvasculature", "Blood-brain barrier"], "by": "Organized and hosted by Hansen Chen", "themes": ["Blood-brain barrier and microvessels"], "announcement": "https://doi.org/10.1161/blog.20260811.691381"}, {"series": "seminar", "kind": "Stroke Bridge Seminar", "mentions": [], "paper": "", "subtitle": "", "slug": "bridge-red-blood-cells-2026", "date": "2026-07-30", "minutes": 62, "title": "Red Blood Cells in Stroke: Beyond Oxygen Delivery", "url": "https://www.youtube.com/watch?v=i8RPe8MRmVY", "people": [{"name": "David J. Roh, MD", "affil": "Columbia University Irving Medical Center", "role": "", "inst": "Columbia University", "country": "United States"}, {"name": "Rachita Sumbria, PhD", "affil": "Chapman University School of Pharmacy and University of California, Irvine", "role": "", "inst": "Chapman University", "country": "United States"}], "summary": "Low hemoglobin and brain injury after intracerebral hemorrhage, and how aged red blood cells damage the cerebral microvasculature.", "tags": ["Red blood cells", "Intracerebral hemorrhage", "Microvasculature"], "by": "Organized and hosted by Hansen Chen", "themes": ["Blood-brain barrier and microvessels", "Brain hemorrhage", "Red blood cells"], "announcement": "https://doi.org/10.1161/blog.20260722.779419"}, {"series": "blog", "slug": "liu-nbo-evt-2026", "date": "2026-07-29", "title": "Translational Hub: Interview With Prof. Ke Jian “Jim” Liu on Normobaric Hyperoxia Plus EVT for Anterior Circulation Large Vessel Occlusion Stroke", "subtitle": "", "kind": "Translational Hub interview", "url": "https://doi.org/10.1161/blog.20260728.503211", "people": [{"name": "Ke Jian “Jim” Liu, PhD", "affil": "Stony Brook University", "role": "", "inst": "Stony Brook University", "country": "United States"}], "mentions": ["Xunming Ji"], "paper": "Multicenter randomized trial of normobaric hyperoxia with thrombectomy, The Lancet.", "summary": "Normobaric hyperoxia from early laboratory observations to a multicenter randomized trial with thrombectomy, and why timing and reperfusion matter for neuroprotection.", "tags": ["Normobaric oxygen", "Neuroprotection", "Thrombectomy", "Clinical trials"], "by": "Interview by Hansen Chen", "themes": ["Thrombectomy and devices", "Neuroprotection", "Clinical trials"], "mentionRoles": {"Xunming Ji": "Mentioned in the interview"}}, {"series": "blog", "slug": "liao-spi-award-2026", "date": "2026-06-22", "title": "Stroke Progress and Innovation Awards 2025: Q&A with Dr. Hong Liao", "subtitle": "", "kind": "Author interview", "url": "https://doi.org/10.1161/blog.20260622.186692", "people": [{"name": "Hong Liao, PhD", "affil": "China Pharmaceutical University, Nanjing", "role": "senior author", "inst": "China Pharmaceutical University", "country": "China"}, {"name": "Hao Sun, PhD", "affil": "China Pharmaceutical University, Nanjing", "role": "first author", "inst": "China Pharmaceutical University", "country": "China"}], "mentions": ["Heng Wang", "Chaoran Wu", "Gang Liu", "Meijun He", "Hao Zhang", "Fengsheng Hou"], "paper": "“Enhancing Neuron Activity Promotes Functional Recovery by Inhibiting Microglia-Mediated Synapse Elimination After Stroke,” Stroke; 2025 Stroke Progress and Innovation Award, second prize.", "summary": "A prize-winning study showing that boosting neuronal activity curbs microglia-mediated synapse elimination and improves recovery after stroke.", "tags": ["Recovery", "Neuroinflammation"], "by": "Interview by Hansen Chen", "themes": ["Neuroinflammation and immunity", "Recovery, rehabilitation and cell therapy"], "mentionRoles": {"Heng Wang": "Co-authors of the award-winning paper", "Chaoran Wu": "Co-authors of the award-winning paper", "Gang Liu": "Co-authors of the award-winning paper", "Meijun He": "Co-authors of the award-winning paper", "Hao Zhang": "Co-authors of the award-winning paper", "Fengsheng Hou": "Co-authors of the award-winning paper"}}, {"series": "blog", "slug": "bridge-seminar-inaugural-recap", "date": "2026-06-02", "title": "Beyond the Infarct: Reflections From the Inaugural Stroke Bridge Seminar", "subtitle": "", "kind": "Seminar recap", "url": "https://doi.org/10.1161/blog.20260601.944879", "people": [{"name": "Marion Buckwalter", "affil": "Stanford University", "role": "", "inst": "Stanford University", "country": "United States"}, {"name": "Louise McCullough", "affil": "UTHealth Houston", "role": "", "inst": "UTHealth Houston", "country": "United States"}], "mentions": ["Rebecca Seastrong", "Erinn Cain", "Johannes Boltze", "Miguel Perez-Pinzon"], "paper": "", "summary": "Reflections on the inaugural Stroke Bridge Seminar: why cognitive decline can continue long after the infarct stabilizes, and how social isolation, sex and systemic biology shape recovery.", "tags": ["Cognitive impairment", "Sex differences", "Recovery"], "by": "Written by Hansen Chen", "themes": ["Recovery, rehabilitation and cell therapy", "Cognitive impairment and aging", "Sex differences"], "mentionRoles": {"Rebecca Seastrong": "Seminar acknowledgments", "Erinn Cain": "Seminar acknowledgments", "Johannes Boltze": "Seminar acknowledgments", "Miguel Perez-Pinzon": "Seminar acknowledgments"}}, {"series": "seminar", "kind": "Stroke Bridge Seminar", "mentions": [], "paper": "", "subtitle": "", "slug": "bridge-normobaric-oxygen-2026", "date": "2026-05-26", "minutes": 63, "title": "Normobaric Oxygen in Stroke: From Experimental Insights to Clinical Perspectives", "url": "https://www.youtube.com/watch?v=pz9YaWtM4qY", "people": [{"name": "Ke Jian “Jim” Liu, PhD", "affil": "Stony Brook University", "role": "", "inst": "Stony Brook University", "country": "United States"}, {"name": "Aneesh B. Singhal, MD", "affil": "Massachusetts General Hospital, Harvard Medical School", "role": "", "inst": "Massachusetts General Hospital", "country": "United States"}], "summary": "The mechanistic case that normobaric oxygen protects the blood-brain barrier in the acute window, and the clinical case for a low-cost, prehospital-ready treatment.", "tags": ["Normobaric oxygen", "Neuroprotection", "Blood-brain barrier"], "by": "Organized and hosted by Hansen Chen", "themes": ["Blood-brain barrier and microvessels", "Neuroprotection"], "announcement": "https://doi.org/10.1161/blog.20260519.781496"}, {"series": "blog", "slug": "isc-2026-red-blood-cells", "date": "2026-04-06", "title": "ISC 2026 Session Report: Red Blood Cells and Stroke Pathogenesis", "subtitle": "", "kind": "Conference report", "url": "https://doi.org/10.1161/blog.20260406.562116", "people": [{"name": "Mark Fisher", "affil": "University of California, Irvine", "role": "host", "inst": "University of California, Irvine", "country": "United States"}, {"name": "Joanna M. Wardlaw", "affil": "University of Edinburgh", "role": "host", "inst": "University of Edinburgh", "country": "United Kingdom"}, {"name": "Wenjun Deng", "affil": "Massachusetts General Hospital, Harvard Medical School", "role": "", "inst": "Massachusetts General Hospital", "country": "United States"}, {"name": "Hyacinth I. Hyacinth", "affil": "University of Cincinnati", "role": "", "inst": "University of Cincinnati", "country": "United States"}, {"name": "David Hess", "affil": "Augusta University", "role": "", "inst": "Augusta University", "country": "United States"}, {"name": "Rachita Sumbria", "affil": "Chapman University", "role": "", "inst": "Chapman University", "country": "United States"}], "mentions": [], "paper": "", "summary": "Red blood cells as active players in stroke: cell mechanics and oxygen delivery, sickle cell disease, and how aged red cells injure the brain endothelium.", "tags": ["Red blood cells", "Microvasculature"], "by": "Written by Hansen Chen", "themes": ["Blood-brain barrier and microvessels", "Red blood cells"]}, {"series": "seminar", "kind": "Stroke Bridge Seminar", "mentions": [], "paper": "", "subtitle": "Inaugural Stroke Bridge Seminar", "slug": "bridge-translational-perspectives-2026", "date": "2026-03-12", "minutes": 61, "title": "Translational Perspectives in Stroke: Neuroimmune and Biological Mechanisms of Recovery and Cognitive Decline", "url": "https://www.youtube.com/watch?v=WB9ADSYICwA", "people": [{"name": "Marion Buckwalter, MD, PhD", "affil": "Stanford University", "role": "", "inst": "Stanford University", "country": "United States"}, {"name": "Louise McCullough, MD, PhD", "affil": "UTHealth Houston", "role": "", "inst": "UTHealth Houston", "country": "United States"}], "summary": "Mechanisms behind poststroke cognitive decline, neuroimmune responses, and the role of biological sex in recovery.", "tags": ["Cognitive impairment", "Sex differences", "Neuroinflammation"], "by": "Organized and hosted by Hansen Chen", "themes": ["Neuroinflammation and immunity", "Cognitive impairment and aging", "Sex differences"], "announcement": "https://doi.org/10.1161/blog.20260225.840129", "recapSlug": "bridge-seminar-inaugural-recap"}, {"series": "blog", "slug": "isc-2026-international-faculty", "date": "2026-03-06", "title": "ISC 2026: Reflections From International Faculty and Investigators", "subtitle": "", "kind": "Conference report", "url": "https://doi.org/10.1161/blog.20260306.462089", "people": [{"name": "Marion Buckwalter", "affil": "Stanford University", "role": "", "inst": "Stanford University", "country": "United States"}, {"name": "Anna M. Planas", "affil": "IIBB-CSIC, IDIBAPS, Barcelona", "role": "", "inst": "IIBB-CSIC, IDIBAPS", "country": "Spain"}, {"name": "Johannes Boltze", "affil": "University of Warwick", "role": "", "inst": "University of Warwick", "country": "United Kingdom"}, {"name": "Wayne Feng", "affil": "Duke University School of Medicine", "role": "", "inst": "Duke University", "country": "United States"}, {"name": "Marietta Zille", "affil": "University of Vienna", "role": "", "inst": "University of Vienna", "country": "Austria"}], "mentions": ["Raghu Vemuganti", "Melinda B. Roaldsen", "Sharon Ramey", "Steve Wolf", "Edward Taub"], "paper": "", "summary": "Five investigators on what stood out at ISC 2026, from the CHOICE-2 trial and the new acute stroke guidelines to rehabilitation trials and preclinical science.", "tags": ["Clinical trials", "Rehabilitation"], "by": "Written by Hansen Chen", "themes": ["Recovery, rehabilitation and cell therapy", "Clinical trials"], "mentionRoles": {"Raghu Vemuganti": "Mentioned in the conference reflections", "Melinda B. Roaldsen": "Mentioned in the conference reflections", "Sharon Ramey": "Mentioned in the conference reflections", "Steve Wolf": "Mentioned in the conference reflections", "Edward Taub": "Mentioned in the conference reflections"}}, {"series": "blog", "slug": "isc-2026-early-career", "date": "2026-02-26", "title": "ISC 2026 Through the Eyes of Early-Career Investigators", "subtitle": "", "kind": "Conference report", "url": "https://doi.org/10.1161/blog.20260226.215546", "people": [{"name": "Zhengzhao Lu", "affil": "Beijing Tiantan Hospital, Capital Medical University", "role": "", "inst": "Beijing Tiantan Hospital, Capital Medical University", "country": "China"}, {"name": "Zhiyu (Roman) Yan", "affil": "Harvard University", "role": "", "inst": "Harvard University", "country": "United States"}, {"name": "Shahil H. Patel", "affil": "University of Miami Miller School of Medicine", "role": "", "inst": "University of Miami", "country": "United States"}, {"name": "Nahin T. Radit", "affil": "Stanford University School of Medicine", "role": "", "inst": "Stanford University", "country": "United States"}, {"name": "Jiahao Zhang", "affil": "Louisiana State University Health Sciences Center", "role": "", "inst": "Louisiana State University Health Sciences Center", "country": "United States"}, {"name": "Kevin Brown Jr", "affil": "Tulane University", "role": "", "inst": "Tulane University", "country": "United States"}, {"name": "Samuel Namian", "affil": "Yale School of Medicine", "role": "", "inst": "Yale School of Medicine", "country": "United States"}, {"name": "Xueting Ding", "affil": "University of California, Irvine", "role": "", "inst": "University of California, Irvine", "country": "United States"}], "mentions": [], "paper": "", "summary": "Trainees and young investigators in clinical medicine, basic science, epidemiology and biostatistics on what stood out to them at ISC 2026.", "tags": ["Early career"], "by": "Written by Hansen Chen", "themes": []}, {"series": "blog", "slug": "heit-zhao-milli-spinner-2025", "date": "2025-12-16", "title": "Innovation & Collaboration: Interview With Drs. Jeremy J. Heit and Ruike Renee Zhao on Milli-spinner Thrombectomy: Bridging Engineering and Stroke Care", "subtitle": "", "kind": "Author interview", "url": "https://doi.org/10.1161/blog.20251216.413422", "people": [{"name": "Jeremy J. Heit, MD, PhD", "affil": "Stanford University", "role": "", "inst": "Stanford University", "country": "United States"}, {"name": "Ruike Renee Zhao, PhD", "affil": "Stanford University", "role": "", "inst": "Stanford University", "country": "United States"}], "mentions": [], "paper": "“Milli-spinner thrombectomy,” Nature.", "summary": "How a neurointerventionalist and an engineer built the milli-spinner, a device that compacts clots for safer, more complete thrombectomy, and its path toward patients.", "tags": ["Devices", "Thrombectomy"], "by": "Interview by Hansen Chen", "themes": ["Thrombectomy and devices"]}, {"series": "blog", "slug": "heitkamp-anesthesia-2025", "date": "2025-08-04", "title": "Interview With Dr. Christian Heitkamp on Anesthesia Strategies for Low NIHSS Stroke Patients", "subtitle": "", "kind": "Author interview", "url": "https://doi.org/10.1161/blog.20250804.205431", "people": [{"name": "Christian Heitkamp, MD", "affil": "University Medical Center Hamburg-Eppendorf", "role": "", "inst": "University Medical Center Hamburg-Eppendorf", "country": "Germany"}], "mentions": [], "paper": "Multicenter study of anesthesia strategy for thrombectomy in minor stroke, Stroke.", "summary": "General anesthesia versus conscious sedation for thrombectomy in minor stroke (NIHSS below 6): similar recanalization, better 90-day outcomes with sedation.", "tags": ["Thrombectomy"], "by": "Interview by Hansen Chen", "themes": ["Thrombectomy and devices"]}, {"series": "blog", "slug": "roh-anemia-ich-2025", "date": "2025-07-18", "title": "Translational Hub: Interview with Dr. David Roh on Anemia and Intracerebral Hemorrhage Outcomes", "subtitle": "", "kind": "Translational Hub interview", "url": "https://doi.org/10.1161/blog.20250718.611926", "people": [{"name": "David J. Roh, MD", "affil": "Columbia University", "role": "", "inst": "Columbia University", "country": "United States"}], "mentions": [], "paper": "“Low Hemoglobin Causes Hematoma Expansion and Poor Intracerebral Hemorrhage Outcomes,” Stroke.", "summary": "Low hemoglobin as a possible cause, not just a marker, of hematoma expansion and poor outcomes after intracerebral hemorrhage, from patient data and two mouse models.", "tags": ["Intracerebral hemorrhage", "Red blood cells"], "by": "Interview by Hansen Chen", "themes": ["Brain hemorrhage", "Red blood cells"]}, {"series": "blog", "slug": "lou-expects-2025", "date": "2025-07-14", "title": "Interview With Dr. Min Lou: The EXPECTS Trial", "subtitle": "", "kind": "Author interview", "url": "https://doi.org/10.1161/blog.20250714.176240", "people": [{"name": "Min Lou, MD, PhD", "affil": "Zhejiang University School of Medicine", "role": "", "inst": "Zhejiang University", "country": "China"}], "mentions": [], "paper": "The EXPECTS trial, New England Journal of Medicine.", "summary": "Intravenous thrombolysis up to 24 hours for posterior circulation stroke, even without perfusion imaging: the design and implications of the EXPECTS trial.", "tags": ["Thrombolysis", "Clinical trials"], "by": "Interview by Hansen Chen", "themes": ["Thrombolysis", "Clinical trials"]}, {"series": "blog", "slug": "volpp-food-is-medicine-2025", "date": "2025-03-28", "title": "Author Interview: Dr. Kevin G. Volpp on “Food Is Medicine: A Presidential Advisory From the American Heart Association”", "subtitle": "", "kind": "Author interview", "url": "https://doi.org/10.1161/blog.20250328.132120", "people": [{"name": "Kevin G. Volpp, MD, PhD", "affil": "Perelman School of Medicine and the Wharton School, University of Pennsylvania", "role": "", "inst": "University of Pennsylvania", "country": "United States"}], "mentions": [], "paper": "“Food Is Medicine: A Presidential Advisory From the American Heart Association,” Circulation.", "summary": "Behind the AHA presidential advisory on Food Is Medicine: the evidence gaps, the research agenda, and what it will take to bring nutrition into care.", "tags": ["Nutrition", "Prevention"], "by": "Interview by Hansen Chen", "themes": ["Risk factors and prevention"]}, {"series": "blog", "slug": "isc-2025-psci", "date": "2025-03-19", "title": "ISC 2025 Session Report: Poststroke Cognitive Impairment and Dementia: New Insights, Challenges and Opportunities", "subtitle": "", "kind": "Conference report", "url": "https://doi.org/10.1161/blog.20250318.456574", "people": [{"name": "Marion Buckwalter", "affil": "Stanford University", "role": "", "inst": "Stanford University", "country": "United States"}], "mentions": [], "paper": "", "summary": "Blood-brain barrier dysfunction and chronic inflammation as drivers of the delayed, neurodegenerative phase of poststroke cognitive impairment.", "tags": ["Cognitive impairment", "Blood-brain barrier", "Neuroinflammation"], "by": "Written by Hansen Chen", "themes": ["Blood-brain barrier and microvessels", "Neuroinflammation and immunity", "Cognitive impairment and aging"]}, {"series": "blog", "slug": "dhamoon-hypoglycemia-2025", "date": "2025-03-13", "title": "Author Interview: Dr. Mandip S. Dhamoon on “Hypoglycemic Events May Trigger Acute Ischemic Stroke Within 30 Days in Those With Diabetes”", "subtitle": "", "kind": "Author interview", "url": "https://doi.org/10.1161/blog.20250313.417062", "people": [{"name": "Mandip S. Dhamoon, MD, DrPH", "affil": "Icahn School of Medicine at Mount Sinai", "role": "", "inst": "Icahn School of Medicine at Mount Sinai", "country": "United States"}], "mentions": [], "paper": "“Hypoglycemic Events May Trigger Acute Ischemic Stroke Within 30 Days in Those With Diabetes: A Case-Crossover Study,” Stroke.", "summary": "A case-crossover study suggesting that hypoglycemic events can trigger ischemic stroke within 30 days in people with diabetes.", "tags": ["Diabetes", "Risk factors"], "by": "Interview by Hansen Chen", "themes": ["Risk factors and prevention"]}, {"series": "blog", "slug": "isc-2025-moyamoya-panel", "date": "2025-03-11", "title": "ISC 2025 Session Report: Insights From the Moyamoya Disease Panel: Genetic, Clinical, and Therapeutic Perspectives", "subtitle": "", "kind": "Conference report", "url": "https://doi.org/10.1161/blog.20250311.9316", "people": [{"name": "Gary K. Steinberg", "affil": "Stanford University", "role": "moderator", "inst": "Stanford University", "country": "United States"}, {"name": "Kazunori Toyoda", "affil": "National Cerebral and Cardiovascular Center, Japan", "role": "moderator", "inst": "National Cerebral and Cardiovascular Center", "country": "Japan"}, {"name": "Satoru Miyawaki", "affil": "University of Tokyo", "role": "", "inst": "University of Tokyo", "country": "Japan"}, {"name": "Shuhei Okazaki", "affil": "NHO Osaka National Hospital", "role": "", "inst": "NHO Osaka National Hospital", "country": "Japan"}, {"name": "Oh Young Bang", "affil": "Samsung Medical Center", "role": "", "inst": "Samsung Medical Center", "country": "South Korea"}, {"name": "Dominique Hervé", "affil": "AP-HP", "role": "", "inst": "AP-HP", "country": "France"}, {"name": "Masafumi Ihara", "affil": "National Cerebral and Cardiovascular Center, Japan", "role": "", "inst": "National Cerebral and Cardiovascular Center", "country": "Japan"}], "mentions": ["Michelle Cheng", "Michael Dowling"], "paper": "", "summary": "An international panel on RNF213 genetics, ethnic differences, screening and treatment in moyamoya disease, including 'second hit' hypotheses.", "tags": ["Moyamoya"], "by": "Written by Hansen Chen", "themes": ["Moyamoya disease"], "mentionRoles": {"Michelle Cheng": "Photo credit", "Michael Dowling": "Panel discussion"}}, {"series": "blog", "slug": "isc-2025-rehab-steinberg", "date": "2025-03-07", "title": "ISC 2025 Session Report: Clinical Rehabilitation and Recovery Oral Abstracts", "subtitle": "Presentation by Gary K. Steinberg", "kind": "Conference report", "url": "https://doi.org/10.1161/blog.20250306.670894", "people": [{"name": "Gary K. Steinberg", "affil": "Stanford University", "role": "", "inst": "Stanford University", "country": "United States"}], "mentions": [], "paper": "", "summary": "First-in-human phase 1/2a results of intracerebral neural stem cell transplantation in chronic ischemic stroke.", "tags": ["Stem cells", "Recovery", "Clinical trials"], "by": "Written by Hansen Chen", "themes": ["Recovery, rehabilitation and cell therapy", "Clinical trials"]}, {"series": "blog", "slug": "isc-2025-wang-feinberg-lecture", "date": "2025-03-06", "title": "ISC 2025: Dr. Yongjun Wang’s Lecture on Thirty Years of Progress in Stroke Treatment", "subtitle": "", "kind": "Conference report", "url": "https://doi.org/10.1161/blog.20250306.44179", "people": [{"name": "Yongjun Wang", "affil": "Beijing Tiantan Hospital, Capital Medical University", "role": "", "inst": "Beijing Tiantan Hospital, Capital Medical University", "country": "China"}], "mentions": [], "paper": "", "summary": "Thirty years of evidence in acute ischemic cerebrovascular disease, including the CHANCE trials of dual antiplatelet therapy, from the 2025 Feinberg Award lecture.", "tags": ["Clinical trials", "Prevention"], "by": "Written by Hansen Chen", "themes": ["Risk factors and prevention", "Clinical trials"]}, {"series": "blog", "slug": "isc-2025-rehab-eng", "date": "2025-03-05", "title": "ISC 2025 Session Report: Clinical Rehabilitation and Recovery Oral Abstracts", "subtitle": "Presentation by Janice J. Eng", "kind": "Conference report", "url": "https://doi.org/10.1161/blog.20250305.981748", "people": [{"name": "Janice J. Eng", "affil": "University of British Columbia", "role": "", "inst": "University of British Columbia", "country": "Canada"}], "mentions": ["Shlee Song"], "paper": "", "summary": "The Walk 'n Watch trial: building more walking practice into routine inpatient rehabilitation across Canadian sites.", "tags": ["Rehabilitation", "Clinical trials"], "by": "Written by Hansen Chen", "themes": ["Recovery, rehabilitation and cell therapy", "Clinical trials"], "mentionRoles": {"Shlee Song": "Editor’s note"}}, {"series": "blog", "slug": "hermann-dnase-2024", "date": "2024-12-18", "title": "Author Interview: Dr. Dirk M. Hermann on “Delayed DNase-I Administration but Not Gasdermin-D Inhibition Induces Hemorrhagic Transformation After Transient Focal Cerebral Ischemia in Mice”", "subtitle": "", "kind": "Author interview", "url": "https://doi.org/10.1161/blog.20241218.556892", "people": [{"name": "Dirk M. Hermann", "affil": "University Hospital Essen, University of Duisburg-Essen", "role": "", "inst": "University of Duisburg-Essen", "country": "Germany"}], "mentions": [], "paper": "“Delayed DNase-I Administration but Not Gasdermin-D Inhibition Induces Hemorrhagic Transformation After Transient Focal Cerebral Ischemia in Mice,” Stroke.", "summary": "Why delayed DNase-I, but not gasdermin-D inhibition, caused brain hemorrhage after ischemia in mice, and what that means for trials targeting neutrophil extracellular traps.", "tags": ["Hemorrhagic transformation", "Neuroinflammation"], "by": "Interview by Hansen Chen", "themes": ["Neuroinflammation and immunity", "Brain hemorrhage"]}, {"series": "blog", "slug": "yang-s1pr1-2024", "date": "2024-08-21", "title": "Author Interview: Dr. Yi Yang on “Progressive Disruption of Sphingosine-1-Phosphate Receptor 1 Correlates with Blood-Brain Barrier Leakage in A Rat Model of Chronic Hypoxic Hypoperfusion”", "subtitle": "", "kind": "Author interview", "url": "https://doi.org/10.1161/blog.20240820.860471", "people": [{"name": "Yi Yang, MD, PhD", "affil": "University of New Mexico School of Medicine", "role": "", "inst": "University of New Mexico", "country": "United States"}], "mentions": [], "paper": "“Progressive Disruption of Sphingosine-1-Phosphate Receptor 1 Correlates with Blood-Brain Barrier Leakage in a Rat Model of Chronic Hypoxic Hypoperfusion,” Aging and Disease.", "summary": "How loss of sphingosine-1-phosphate receptor 1 tracks with progressive blood-brain barrier leakage in a rat model of chronic hypoxic hypoperfusion.", "tags": ["Blood-brain barrier", "Small vessel disease"], "by": "Interview by Hansen Chen", "themes": ["Blood-brain barrier and microvessels"]}, {"series": "blog", "slug": "raval-ecigarette-2024", "date": "2024-08-14", "title": "Author Interview: Dr. Ami P. Raval on “Electronic Cigarette Vape Exposure Exacerbates Post-Ischemic Outcomes in Female but Not in Male Rats”", "subtitle": "", "kind": "Author interview", "url": "https://doi.org/10.1161/blog.20240814.49457", "people": [{"name": "Ami P. Raval, PhD, MSPH", "affil": "University of Miami Miller School of Medicine", "role": "", "inst": "University of Miami", "country": "United States"}], "mentions": [], "paper": "“Electronic Cigarette Vape Exposure Exacerbates Post-Ischemic Outcomes in Female but Not in Male Rats,” Stroke, March 2024.", "summary": "Why brief e-cigarette exposure worsened stroke outcomes in female but not male rats, and the roles of estrogen signaling and brain lipids.", "tags": ["Sex differences", "Risk factors"], "by": "Interview by Hansen Chen", "themes": ["Sex differences", "Risk factors and prevention"]}, {"series": "blog", "slug": "leira-uric-acid-2024", "date": "2024-06-05", "title": "Author Interview: Dr. Enrique C. Leira on “Uric Acid: A Translational Journey in Cerebroprotection That Spanned Preclinical and Human Data”", "subtitle": "", "kind": "Author interview", "url": "https://doi.org/10.1161/blog.20240604.267377", "people": [{"name": "Enrique C. Leira, MD, MS", "affil": "University of Iowa Carver College of Medicine", "role": "", "inst": "University of Iowa", "country": "United States"}], "mentions": [], "paper": "“Uric Acid: A Translational Journey in Cerebroprotection That Spanned Preclinical and Human Data,” Neurology.", "summary": "Uric acid as an add-on to thrombectomy: from rigorous preclinical testing in SPAN to clinical trials, and the NIH StrokeNet thrombectomy platform.", "tags": ["Neuroprotection", "Thrombectomy", "Clinical trials"], "by": "Interview by Hansen Chen", "themes": ["Thrombectomy and devices", "Neuroprotection", "Clinical trials"]}, {"series": "blog", "slug": "zhang-npc-transplant-2024", "date": "2024-04-17", "title": "Author Interview: Dr. Su-Chun Zhang on “Enabling Survival of Transplanted Neural Precursor Cells in the Ischemic Brain”", "subtitle": "", "kind": "Author interview", "url": "https://doi.org/10.1161/blog.20240417.509726", "people": [{"name": "Su-Chun Zhang, MD, PhD", "affil": "University of Wisconsin–Madison", "role": "", "inst": "University of Wisconsin–Madison", "country": "United States"}], "mentions": ["Mark Tuszynski"], "paper": "“Enabling Survival of Transplanted Neural Precursor Cells in the Ischemic Brain,” Advanced Science.", "summary": "How to help transplanted human neural precursor cells survive in the ischemic brain, and what that means for cell therapy after stroke.", "tags": ["Stem cells", "Recovery"], "by": "Interview by Hansen Chen", "themes": ["Recovery, rehabilitation and cell therapy"], "mentionRoles": {"Mark Tuszynski": "Research discussed in the interview"}}, {"series": "blog", "slug": "isc-2024-neurovascular-unit", "date": "2024-03-20", "title": "ISC 2024: “The Neurovascular Unit: Cellular Targets for State-of-the-Art Advancement of Treatment Strategies for Ischemic Stroke”", "subtitle": "", "kind": "Conference report", "url": "https://doi.org/10.1161/blog.20240319.196776", "people": [{"name": "Thomas Davis", "affil": "University of Arizona", "role": "moderator", "inst": "University of Arizona", "country": "United States"}, {"name": "Midori Yenari", "affil": "University of California, San Francisco", "role": "", "inst": "University of California, San Francisco", "country": "United States"}, {"name": "Anuska Andjelkovic", "affil": "University of Michigan", "role": "", "inst": "University of Michigan", "country": "United States"}, {"name": "Patrick Ronaldson", "affil": "University of Arizona", "role": "", "inst": "University of Arizona", "country": "United States"}, {"name": "Elga Esposito", "affil": "Massachusetts General Hospital", "role": "", "inst": "Massachusetts General Hospital", "country": "United States"}], "mentions": ["Abraham Alahmad"], "paper": "", "summary": "Neurovascular unit targets from the acute to the chronic phase: treatment windows, tight-junction proteins in barrier damage, drug delivery across the barrier, and day–night variation in stroke research.", "tags": ["Blood-brain barrier", "Neuroprotection"], "by": "Written by Hansen Chen", "themes": ["Blood-brain barrier and microvessels", "Neuroprotection"], "mentionRoles": {"Abraham Alahmad": "Conference speaker"}}, {"series": "blog", "slug": "steinberg-2024", "date": "2024-03-04", "title": "Interview: Dr. Gary K. Steinberg on Pioneering Stroke Recovery Research", "subtitle": "", "kind": "Author interview", "url": "https://doi.org/10.1161/blog.20240304.133369", "people": [{"name": "Gary K. Steinberg, MD, PhD", "affil": "Stanford University", "role": "", "inst": "Stanford University", "country": "United States"}], "mentions": [], "paper": "", "summary": "A conversation on decades of stroke recovery research, including the first neural stem cell transplantation trials for stroke in North America.", "tags": ["Stem cells", "Recovery"], "by": "Interview by Hansen Chen", "themes": ["Recovery, rehabilitation and cell therapy"]}, {"series": "blog", "slug": "isc-2024-bbb-brain-health", "date": "2024-02-23", "title": "ISC 2024: “The Blood Brain Barrier in Brain Health”", "subtitle": "", "kind": "Conference report", "url": "https://doi.org/10.1161/blog.20240222.503208", "people": [{"name": "Karen Furie", "affil": "Brown University", "role": "moderator", "inst": "Brown University", "country": "United States"}, {"name": "Mitchell Elkind", "affil": "American Heart Association", "role": "moderator", "inst": "American Heart Association", "country": "United States"}, {"name": "Marion Buckwalter", "affil": "Stanford University", "role": "", "inst": "Stanford University", "country": "United States"}, {"name": "Fred Gage", "affil": "Salk Institute", "role": "", "inst": "Salk Institute", "country": "United States"}, {"name": "Andrew A. Pieper", "affil": "Case Western Reserve University", "role": "", "inst": "Case Western Reserve University", "country": "United States"}], "mentions": [], "paper": "", "summary": "An AHA–Allen Frontiers Group session on the blood-brain barrier: poststroke neurodegeneration and cognitive decline, models of the human barrier, and protecting it in neurodegenerative disease.", "tags": ["Blood-brain barrier", "Cognitive impairment"], "by": "Written by Hansen Chen", "themes": ["Blood-brain barrier and microvessels", "Cognitive impairment and aging"]}, {"series": "blog", "slug": "mccullough-2024", "date": "2024-01-26", "title": "Interview: Dr. Louise McCullough on the Influence of Sex on Stroke", "subtitle": "", "kind": "Author interview", "url": "https://doi.org/10.1161/blog.20240126.245282", "people": [{"name": "Louise McCullough, MD, PhD", "affil": "UTHealth Houston", "role": "", "inst": "UTHealth Houston", "country": "United States"}], "mentions": [], "paper": "", "summary": "How biological sex shapes stroke risk, outcomes and mechanisms, from clinical observations to inflammation and the gut–brain axis.", "tags": ["Sex differences", "Neuroinflammation"], "by": "Interview by Hansen Chen", "themes": ["Neuroinflammation and immunity", "Sex differences"]}, {"series": "blog", "slug": "wsc-2023-thrombolysis-grey", "date": "2023-11-03", "title": "WSC 2023: “Thrombolysis for Acute Ischemic Stroke: Exploring the Grey”", "subtitle": "", "kind": "Conference report", "url": "https://doi.org/10.1161/blog.20231102.476364", "people": [{"name": "Georgios Tsivgoulis", "affil": "National and Kapodistrian University of Athens", "role": "chair", "inst": "National and Kapodistrian University of Athens", "country": "Greece"}, {"name": "Shelagh Coutts", "affil": "University of Calgary", "role": "chair", "inst": "University of Calgary", "country": "Canada"}, {"name": "Thomas Meinel", "affil": "Stroke Research Center Bern", "role": "", "inst": "Stroke Research Center Bern", "country": "Switzerland"}, {"name": "Christian Nolte", "affil": "Charité and Center for Stroke Research Berlin", "role": "", "inst": "Charité – Universitätsmedizin Berlin", "country": "Germany"}], "mentions": [], "paper": "", "summary": "Grey zones in thrombolysis: patients on anticoagulants, small vessel disease on imaging, minor stroke, and the underrepresentation of patients over 80 in trials.", "tags": ["Thrombolysis", "Clinical trials", "Imaging"], "by": "Written by Hansen Chen", "themes": ["Thrombolysis", "Clinical trials"]}, {"series": "blog", "slug": "wsc-2023-paradigm-shifts", "date": "2023-11-02", "title": "WSC 2023: “Paradigm Shifts in the Management of Acute Ischemic Stroke”", "subtitle": "", "kind": "Conference report", "url": "https://doi.org/10.1161/blog.20231102.629075", "people": [{"name": "Yunyun Xiong", "affil": "China", "role": "chair", "inst": "", "country": "China"}, {"name": "Bijoy Menon", "affil": "University of Calgary", "role": "chair", "inst": "University of Calgary", "country": "Canada"}, {"name": "Yongchai Nilanont", "affil": "Mahidol University", "role": "", "inst": "Mahidol University", "country": "Thailand"}, {"name": "Götz Thomalla", "affil": "University Medical Center Hamburg-Eppendorf", "role": "", "inst": "University Medical Center Hamburg-Eppendorf", "country": "Germany"}, {"name": "Tudor G. Jovin", "affil": "Cooper University Health Care", "role": "", "inst": "Cooper University Health Care", "country": "United States"}], "mentions": [], "paper": "", "summary": "Tenecteplase versus alteplase, mobile stroke units in Thailand, imaging-guided thrombolysis for wake-up stroke, and a year of thrombectomy evidence, from World Stroke Congress 2023.", "tags": ["Thrombolysis", "Thrombectomy", "Imaging"], "by": "Written by Hansen Chen", "themes": ["Thrombectomy and devices", "Thrombolysis"]}, {"series": "blog", "slug": "wsc-2023-evt-adjuvant", "date": "2023-10-19", "title": "WSC 2023: “Emerging Evidence on Endovascular Treatment in Acute Ischemic Stroke: Adjuvant Therapies”", "subtitle": "", "kind": "Conference report", "url": "https://doi.org/10.1161/blog.20231019.179195", "people": [{"name": "Eva A. Mistry", "affil": "University of Cincinnati", "role": "chair", "inst": "University of Cincinnati", "country": "United States"}, {"name": "Natan Bornstein", "affil": "Israel", "role": "chair", "inst": "", "country": "Israel"}, {"name": "Michael Hill", "affil": "University of Calgary", "role": "", "inst": "University of Calgary", "country": "Canada"}, {"name": "Geoffrey Donnan", "affil": "University of Melbourne", "role": "", "inst": "University of Melbourne", "country": "Australia"}, {"name": "Alexandre Poppe", "affil": "Université de Montréal", "role": "", "inst": "Université de Montréal", "country": "Canada"}], "mentions": [], "paper": "", "summary": "Adjunctive neuroprotection, intra-arterial thrombolysis with thrombectomy, blood pressure targets after reperfusion, and tandem occlusions, from a World Stroke Congress 2023 session.", "tags": ["Thrombectomy", "Neuroprotection"], "by": "Written by Hansen Chen", "themes": ["Thrombectomy and devices", "Neuroprotection"]}, {"series": "blog", "slug": "ji-postconditioning-2023", "date": "2023-09-28", "title": "Author Interview: Dr. Xunming Ji on “Safety and Tolerability of Direct Ischemic Postconditioning Following Thrombectomy for Acute Ischemic Stroke”", "subtitle": "", "kind": "Author interview", "url": "https://doi.org/10.1161/blog.20230928.707863", "people": [{"name": "Xunming Ji, MD, PhD", "affil": "Xuanwu Hospital, Capital Medical University, Beijing", "role": "", "inst": "Xuanwu Hospital, Capital Medical University", "country": "China"}], "mentions": [], "paper": "“Safety and Tolerability of Direct Ischemic Postconditioning Following Thrombectomy for Acute Ischemic Stroke,” Stroke, September 2023.", "summary": "Safety and tolerability of direct ischemic postconditioning delivered right after thrombectomy, and the next steps for the approach.", "tags": ["Thrombectomy", "Neuroprotection", "Clinical trials"], "by": "Interview by Hansen Chen", "themes": ["Thrombectomy and devices", "Neuroprotection", "Clinical trials"]}, {"series": "blog", "slug": "neurovascular-coupling-2023", "date": "2023-09-01", "title": "Neurovascular Coupling and Microcirculatory Dysfunction in Ischemic Stroke: Unveiling the Links", "subtitle": "", "kind": "Commentary", "url": "https://doi.org/10.1161/blog.20230901.449296", "people": [], "mentions": [], "paper": "Staehr C, Giblin JT, Gutiérrez-Jiménez E, Guldbrandsen HØ, Tang J, Sandow SL, Boas DA, Matchkov VV. Neurovascular Uncoupling Is Linked to Microcirculatory Dysfunction in Regions Outside the Ischemic Core Following Ischemic Stroke. J Am Heart Assoc. 2023;12:e029527.", "summary": "On a study in awake mice linking neurovascular uncoupling to microcirculatory dysfunction in peri-ischemic tissue beyond the infarct core.", "tags": ["Microvasculature"], "by": "Written by Hansen Chen", "themes": ["Blood-brain barrier and microvessels"]}, {"series": "blog", "slug": "poststroke-immunosuppression-2023", "date": "2023-08-16", "title": "Post-Stroke Immune Suppression: What Happens to the Innate Immune System?", "subtitle": "", "kind": "Commentary", "url": "https://doi.org/10.1161/blog.20230816.107308", "people": [], "mentions": [], "paper": "Xie W, Simats A, Guo Y, Huang T, Sun X, Chen W, Lin Y, Wang X, Lai Z, Yu W, et al. Perspective Review of Myeloid Immune Cell Responses and Poststroke Immunosuppression. Stroke. 2023;54:1920–1929.", "summary": "On a review of how myeloid cell dysregulation drives stroke-induced immunosuppression and the infections that follow, and why preventive antibiotics have fallen short.", "tags": ["Neuroinflammation", "Infection"], "by": "Written by Hansen Chen", "themes": ["Neuroinflammation and immunity"]}, {"series": "blog", "slug": "keystone-neuroimmune-2023", "date": "2023-08-10", "title": "Talks Summary From Keystone Symposia: Neuroimmune Interactions: From Basic Mechanisms to Novel Therapeutic Directions", "subtitle": "", "kind": "Conference report", "url": "https://doi.org/10.1161/blog.20230809.604635", "people": [{"name": "Katerina Akassoglou", "affil": "University of California, San Francisco", "role": "", "inst": "University of California, San Francisco", "country": "United States"}, {"name": "Dorian McGavern", "affil": "National Institute of Neurological Disorders and Stroke, NIH", "role": "", "inst": "National Institutes of Health", "country": "United States"}], "mentions": [], "paper": "", "summary": "Two talks from the Keystone Symposia on neuroimmune interactions: fibrinogen as a driver of neuroinflammation and neurodegeneration, and immune responses to injury of the meningeal and brain vasculature.", "tags": ["Neuroinflammation", "Blood-brain barrier"], "by": "Written by Hansen Chen", "themes": ["Blood-brain barrier and microvessels", "Neuroinflammation and immunity"]}, {"series": "blog", "slug": "seners-2023", "date": "2023-07-31", "title": "Author Interview: Dr. Pierre Seners on “Infarct Core Growth During Interhospital Transfer For Thrombectomy Is Faster At Night”", "subtitle": "", "kind": "Author interview", "url": "https://doi.org/10.1161/blog.20230731.799717", "people": [{"name": "Pierre Seners, MD, PhD", "affil": "Stanford Stroke Center, Stanford University", "role": "", "inst": "Stanford University", "country": "United States"}], "mentions": [], "paper": "“Infarct Core Growth During Interhospital Transfer for Thrombectomy Is Faster at Night,” Stroke.", "summary": "Infarct cores grew faster during nighttime interhospital transfers for thrombectomy; a conversation about possible reasons and what the finding could mean for transfer systems.", "tags": ["Thrombectomy", "Imaging"], "by": "Interview by Hansen Chen", "themes": ["Thrombectomy and devices"]}, {"series": "blog", "slug": "neurovasculome-2023", "date": "2023-07-26", "title": "Emerging Neurovasculome Research: A New Hope for Cognitive Impairment", "subtitle": "", "kind": "Commentary", "url": "https://doi.org/10.1161/blog.20230724.782016", "people": [], "mentions": [], "paper": "Iadecola C, Smith EE, Anrather J, Gu C, Mishra A, Misra S, Perez-Pinzon MA, Shih AY, Sorond FA, van Veluw SJ, Wellington CL; on behalf of the American Heart Association Stroke Council and others. The Neurovasculome: Key Roles in Brain Health and Cognitive Impairment: A Scientific Statement From the American Heart Association/American Stroke Association. Stroke. 2023;54:e251–e271.", "summary": "On the AHA/ASA scientific statement that frames the neurovasculome, the brain's vascular networks and their partners, as a route to understanding, diagnosing and treating cognitive impairment.", "tags": ["Cognitive impairment", "Microvasculature"], "by": "Written by Hansen Chen", "themes": ["Blood-brain barrier and microvessels", "Cognitive impairment and aging"]}, {"series": "blog", "slug": "resveratrol-septal-cholinergic-2023", "date": "2023-07-20", "title": "Resveratrol Protects Septal Cholinergic Cells From Secondary Neurodegeneration Following Stroke", "subtitle": "", "kind": "Commentary", "url": "https://doi.org/10.1161/blog.20230720.468942", "people": [], "mentions": [], "paper": "López-Morales MA, Escobar I, Saul I, Jackson CW, Ferrier FJ, Fagioli EA, Raval AP, Dave KR, Perez-Pinzon MA. Resveratrol Preconditioning Mitigates Ischemia-Induced Septal Cholinergic Cell Loss and Memory Impairments. Stroke. 2023;54:1099–1109.", "summary": "On a rodent study in which resveratrol preconditioning protected septal cholinergic neurons from secondary degeneration after stroke and preserved memory.", "tags": ["Cognitive impairment", "Neuroprotection"], "by": "Written by Hansen Chen", "themes": ["Neuroprotection", "Cognitive impairment and aging"]}, {"series": "blog", "slug": "bbb-aging-neurodegeneration-2023", "date": "2023-06-29", "title": "The Blood-Brain Barrier: The Frontier in Aging and Neurodegeneration", "subtitle": "", "kind": "Commentary", "url": "https://doi.org/10.1161/blog.20230629.718116", "people": [], "mentions": [], "paper": "Andjelkovic AV, Situ M, Citalan-Madrid AF, Stamatovic SM, Xiang J, Keep RF. Blood-Brain Barrier Dysfunction in Normal Aging and Neurodegeneration: Mechanisms, Impact, and Treatments. Stroke. 2023;54:661–672.", "summary": "A plain-language guide to how the blood-brain barrier changes with normal aging and in neurodegenerative and vascular cognitive disorders, and what that means for treatment.", "tags": ["Blood-brain barrier", "Aging", "Cognitive impairment"], "by": "Written by Hansen Chen", "themes": ["Blood-brain barrier and microvessels", "Cognitive impairment and aging"]}, {"series": "blog", "slug": "hmgb1-opc-migration-2023", "date": "2023-05-17", "title": "HMGB1 Promotes Oligodendrocyte Precursor Cells Migration", "subtitle": "", "kind": "Commentary", "url": "https://doi.org/10.1161/blog.20230517.828013", "people": [], "mentions": [], "paper": "Choi JY, Jin X, Kim H, Koh S, Cho HJ, Kim BG. High Mobility Group Box 1 as an Autocrine Chemoattractant for Oligodendrocyte Lineage Cells in White Matter Stroke. Stroke. 2023;54:575–586.", "summary": "Commentary on evidence that HMGB1 acts as an autocrine chemoattractant that draws oligodendrocyte precursor cells into white matter stroke lesions, a possible lever for remyelination.", "tags": ["White matter", "Recovery"], "by": "Written by Hansen Chen", "themes": ["Recovery, rehabilitation and cell therapy"]}]}</script>
+<script>
+{
+const SITE_URL = "https://drhansenchen.github.io/stroke-bridge/";
+const D = JSON.parse(document.getElementById("data").textContent);
+const todayISO = () => { const d = new Date(); return [d.getFullYear(), String(d.getMonth()+1).padStart(2,"0"), String(d.getDate()).padStart(2,"0")].join("-"); };
+
+/* A session announced but not yet held shows only in the #next banner, with
+   its Register button, until it has ended (the exact end when it has a time
+   and zone, otherwise the end of its date). The archive lists only what can
+   be opened: a held session joins it, and the counts, once its recording
+   link (url) is added and build.py is run. Until then the banner shows it as
+   the most recent seminar, with no button. */
+const tzOffsetMin = (tz, ms) => {
+  const p = Object.fromEntries(new Intl.DateTimeFormat("en-US", {timeZone: tz, hourCycle: "h23",
+    year: "numeric", month: "2-digit", day: "2-digit", hour: "2-digit", minute: "2-digit", second: "2-digit"})
+    .formatToParts(new Date(ms)).map(x => [x.type, x.value]));
+  return (Date.UTC(+p.year, +p.month - 1, +p.day, +p.hour, +p.minute, +p.second) - ms) / 60000;
+};
+const endsAt = e => {
+  if(!(e.time && e.tz)) return null;
+  const [y, m, d] = e.date.split("-").map(Number), [hh, mm] = e.time.split(":").map(Number);
+  const wall = Date.UTC(y, m - 1, d, hh, mm);
+  return wall - tzOffsetMin(e.tz, wall) * 60000 + (Number(e.durationMinutes) || 60) * 60000;
+};
+
+const isUpcoming = e => { const t = endsAt(e); return t != null ? Date.now() < t : (e.series === "seminar" ? e.date >= todayISO() : e.date > todayISO()); };
+const HELD = D.entries.filter(e => !isUpcoming(e));
+const E = HELD.filter(e => e.url);
+const SER = D.series;
+const ORDER = Object.keys(SER);
+const MON = ["Jan","Feb","Mar","Apr","May","Jun","Jul","Aug","Sep","Oct","Nov","Dec"];
+const norm = s => String(s).normalize("NFD").replace(/[̀-ͯ]/g,"").toLowerCase();
+const squash = s => String(s).replace(/[^a-z0-9]+/g, "");
+function aliasesOf(name){
+  const tk = norm(String(name).split(",")[0].replace(/[“”"(].*?[”")]/g, " ")).split(/[\s.]+/).filter(Boolean);
+  let i = tk.length - 1;
+  if(i > 1 && /^(jr|sr|ii|iii)$/.test(tk[i])) i--;
+  const given = tk.slice(0, i).flatMap(x => x.split("-")).filter(Boolean);
+  if(!given.length) return "";
+  const ini = given.map(x => x[0]).join("");
+  return [given.join(""), ini + " " + tk[i], ini + tk[i]].join(" ");
+}
+function osa(a, b, max){
+  if(Math.abs(a.length - b.length) > max) return max + 1;
+  let p2 = null, p = Array.from({length: b.length + 1}, (_, j) => j);
+  for(let i = 1; i <= a.length; i++){
+    const c = [i]; let lo = i;
+    for(let j = 1; j <= b.length; j++){
+      let v = Math.min(p[j] + 1, c[j-1] + 1, p[j-1] + (a[i-1] === b[j-1] ? 0 : 1));
+      if(i > 1 && j > 1 && a[i-1] === b[j-2] && a[i-2] === b[j-1]) v = Math.min(v, p2[j-2] + 1);
+      c.push(v); if(v < lo) lo = v;
+    }
+    if(lo > max) return max + 1;
+    p2 = p; p = c;
+  }
+  return p[b.length];
+}
+const has = (o, t) => o.hay.includes(t) || (squash(t).length >= 5 && o.sq.includes(squash(t)));
+function fuzzyHits(o, words){
+  const out = [];
+  for(const t of words){
+    if(has(o, t)){ out.push(t); continue; }
+    const tol = t.length >= 8 ? 2 : (t.length >= 4 ? 1 : 0);
+    if(!tol) return null;
+    let best = null;
+    for(const w of o.tok){ if(osa(t, w, tol) <= tol){ best = w; break; } }
+    if(!best) return null;
+    out.push(best);
+  }
+  return out;
+}
+const prep = o => { o.sq = squash(o.hay); o.tok = new Set(o.hay.split(/[^a-z0-9]+/).filter(w => w.length > 2)); };
+const esc = s => String(s).replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+const $ = id => document.getElementById(id);
+const input = $("q"), list = $("list"), count = $("count"), readout = $("readout"), sv = $("sv");
+const reduce = matchMedia("(prefers-reduced-motion: reduce)").matches;
+let F = "all", TH = "", C = "", VIEW = "pieces", terms = [], phrase = "", hterms = [], FZ = null;
+const STOP = new Set(["of","the","and","in","on","for","a","an","at","to","with","from","by","de"]);
+
+E.forEach(e => {
+  const [y,m,d] = e.date.split("-").map(Number);
+  e.y = y; e.md = MON[m-1] + " " + d; e.long = MON[m-1] + " " + d + ", " + y;
+  e.t = Date.UTC(y, m-1, d);
+  e.hay = norm([e.title,e.subtitle,e.by||"",e.kind,SER[e.series].name,e.people.map(p=>p.name+" "+p.affil+" "+p.role).join(" "),e.mentions.join(" "),e.paper,e.summary,e.tags.join(" "),(e.themes||[]).join(" "),e.long, new Date(e.t).toLocaleString("en-US",{month:"long",timeZone:"UTC"})].join(" "));
+  e.hay0 = e.hay;
+  e.hay += " " + e.people.map(p => aliasesOf(p.name)).join(" ");
+  prep(e);
+});
+
+function hl(text){
+  text = String(text||"");
+  const terms = hterms;
+  if(!terms.length || !text) return esc(text);
+  let n = "", map = [];
+  for(let i=0;i<text.length;i++){ for(const ch of norm(text[i])){ n += ch; map.push(i); } }
+  const r = [];
+  for(const t of terms){
+    let k = n.indexOf(t), found = false;
+    while(k > -1){ found = true; r.push([map[k], map[k+t.length-1]+1]); k = n.indexOf(t, k+t.length); }
+    const st = squash(t);
+    if(!found && st.length >= 5){ for(const x of n.matchAll(new RegExp(st.split("").join("[^a-z0-9]*"), "g"))) r.push([map[x.index], map[x.index + x[0].length - 1] + 1]); }
+  }
+  if(!r.length) return esc(text);
+  r.sort((a,b)=>a[0]-b[0]);
+  const m = [r[0]];
+  for(const x of r.slice(1)){ const l = m[m.length-1]; if(x[0] <= l[1]) l[1] = Math.max(l[1], x[1]); else m.push(x); }
+  let out = "", p = 0;
+  for(const [a,b] of m){ out += esc(text.slice(p,a)) + "<mark>" + esc(text.slice(a,b)) + "</mark>"; p = b; }
+  return out + esc(text.slice(p));
+}
+const hits = s => hterms.length && hterms.some(t => norm(s).includes(t));
+const pkey = n => { const toks = norm(String(n).split(",")[0].replace(/[“”"(].*?[”")]/g," ")).split(/[\s.]+/).filter(x => x.length > 1); return toks.length ? toks[0] + " " + toks[toks.length-1] : ""; };
+E.forEach(e => { e.themes = e.themes || []; e.pk = new Set(e.people.filter(p => p.role !== "co-author").map(p => pkey(p.name))); });
+E.forEach(e => {
+  e.rel = E.filter(o => o !== e).map(o => {
+    let s = 0;
+    for(const th of e.themes) if(o.themes.includes(th)) s += 1;
+    for(const tg of e.tags) if(o.tags.includes(tg)) s += 1;
+    for(const k of e.pk) if(o.pk.has(k)) s += 3;
+    return [s, o];
+  }).filter(x => x[0] >= 2).sort((a,b) => b[0]-a[0] || b[1].t - a[1].t).slice(0,3).map(x => x[1]);
+});
+const ama = n => { const base = String(n).split(",")[0].replace(/[“”"(].*?[”")]/g," ").trim().split(/\s+/); const last = base.pop(); return last + " " + base.map(w => w.split("-").map(x => x[0]).join("")).join(""); };
+const endp = s => /[.?!]["”]?$/.test(s) ? s : (/["”]$/.test(s) ? s.slice(0,-1) + "." + s.slice(-1) : s + ".");
+function citeOf(e){
+  if(e.series === "blog") return `Chen H. ${endp(e.title)} Blogging Stroke. Published ${e.long}. doi:${e.url.replace("https://doi.org/","")}`;
+  if(e.series === "tsr") return `${e.cite_authors || "Chen H"}. ${endp(e.title)} Translational Stroke Exchange, Springer Nature Research Communities. Published ${e.long}. ${e.url}`;
+  return `${e.people.map(p => ama(p.name)).join(", ")}. ${e.title} [webinar]. Stroke Bridge Seminar, hosted by Chen H. ${e.long}.${e.url ? " " + e.url : ""}`;
+}
+const matches = e => !terms.length || (terms.length > 1 && e.hay.includes(phrase)) || terms.every(t => has(e, t));
+
+// Keep the recording, announcement and recap on a single seminar entry.
+const entriesBySlug = new Map(D.entries.map(item => [item.slug, item]));
+function seminarLinks(e) {
+  if(e.series !== "seminar") return "";
+  const recap = entriesBySlug.get(e.recapSlug);
+  const arrow = '<svg aria-hidden="true" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round"><path d="M3.5 12.5 12.5 3.5m-7 0h7v7"/></svg>';
+  const link = (kind,label,url,description) => {
+    if (!url || !/^https:\/\/doi\.org\/10\.1161\/blog\.\d{8}\.\d+$/.test(url)) return "";
+    return `<a class="seminar-link ${kind}" href="${esc(url)}" target="_blank" rel="noopener noreferrer" title="${esc(description)}" aria-label="${esc(label+' for '+e.title+' (opens in a new tab)')}">${label}${arrow}</a>`;
+  };
+  return link("announcement","Official Announcement",e.announcement,"AHA Journals Switchboard — "+e.title)
+       + link("recap","Seminar Recap",recap?.url,recap?.title+" — Hansen Chen, Blogging Stroke");
+}
+function archiveActions(e) {
+  const primary = e.url ? `<a class="go" href="${esc(e.url)}" target="_blank" rel="noopener">${SER[e.series].go}${e.minutes?`, ${e.minutes} min`:""}</a>` : "";
+  if(e.series !== "seminar") return primary;
+  return `<div class="seminar-actions">${primary}${seminarLinks(e)}</div>`;
+}
+
+function card(e){
+  const words = terms.filter(t => t.length > 1 && !STOP.has(t));
+  hterms = (FZ && FZ.has(e.slug)) ? FZ.get(e.slug) : (terms.length > 1 && e.hay0.includes(phrase)) ? [phrase] : (words.length ? words : terms);
+  const shown = e.people.filter(p => p.role !== "co-author");
+  const ppl = shown.length ? `<ul class="ppl">${shown.map(p=>`<li><b>${hl(p.name)}</b>${p.affil?`, <span>${hl(p.affil)}</span>`:""}${p.role?` <i>(${hl(p.role)})</i>`:""}</li>`).join("")}</ul>` : "";
+  const exactMention = e.mentions.filter(name => phrase && norm(name) === phrase);
+  const also = exactMention.length ? exactMention : e.mentions.filter(hits);
+  const groups = new Map();
+  for (const name of also) {
+    const label = e.mentionRoles?.[name] || "Also mentioned";
+    if (!groups.has(label)) groups.set(label, []);
+    groups.get(label).push(name);
+  }
+  return `<article class="entry s-${e.series}" id="${esc(e.slug)}">
+  <div class="when"><time datetime="${esc(e.date)}">${esc(e.md)}</time></div>
+  <div>
+    <p class="kind"><i class="mk" aria-hidden="true"></i>${hl(e.kind)}</p>
+    <h3>${e.url ? `<a href="${esc(e.url)}" target="_blank" rel="noopener">${hl(e.title)}</a>` : hl(e.title)}</h3>
+    ${e.subtitle?`<p class="sub">${hl(e.subtitle)}</p>`:""}
+    ${e.by?`<p class="by">${hl(e.by)}</p>`:""}
+    ${ppl}
+    <p class="sum">${hl(e.summary)}</p>
+    ${e.url ? `<p class="purl">${esc(e.url)}</p>` : ""}
+    ${e.paper?`<p class="paper"><b>Article.</b> ${hl(e.paper)}</p>`:""}
+    ${Array.from(groups, ([label,names])=>`<p class="also"><b>${esc(label)}</b> &middot; ${names.map(hl).join(", ")}</p>`).join("")}
+    ${e.rel.length?`<div class="rel"><b>Related</b>${e.rel.map(o=>`<a href="#${esc(o.slug)}"><span>${esc(o.md+", "+o.y)}</span>${esc(o.title)}</a>`).join("")}</div>`:""}
+    <div class="foot">${archiveActions(e)}<button type="button" class="cp" data-slug="${esc(e.slug)}">Copy link</button><button type="button" class="cp" data-cite="${esc(e.slug)}">Cite</button>${e.tags.length?`<span class="tags">${e.tags.map(t=>`<button type="button" class="tag">${hl(t)}</button>`).join("")}</span>`:""}</div>
+  </div>
+</article>`;
+}
+
+function renderPieces(){
+  phrase = norm(input.value.trim()).replace(/\s+/g," ");
+  terms = phrase.split(" ").filter(Boolean);
+  const inScope = e => (F==="all" || e.series===F) && (!TH || e.themes.includes(TH));
+  FZ = null;
+  let shown = E.filter(e => inScope(e) && matches(e));
+  if(!shown.length && terms.length){
+    const words = terms.filter(t => !STOP.has(t)), fm = new Map();
+    const near = words.length ? E.filter(e => { if(!inScope(e)) return false; const h = fuzzyHits(e, words); if(h) fm.set(e.slug, h); return !!h; }) : [];
+    if(near.length){ shown = near; FZ = fm; }
+  }
+  const ids = new Set(shown.map(e=>e.slug));
+  sv.querySelectorAll("a[data-s]").forEach(a => a.classList.toggle("off", !ids.has(a.dataset.s)));
+  document.querySelectorAll("#tgrid .u").forEach(a => a.classList.toggle("off", !ids.has(a.dataset.s)));
+  document.querySelectorAll("#tgrid .tl-btn").forEach(b => b.setAttribute("aria-pressed", String(b.dataset.th === TH)));
+  const label = (F==="all" ? "" : " in " + SER[F].name) + (TH ? " on " + TH.toLowerCase() : "");
+  count.textContent = FZ ? `No exact match for “${input.value.trim()}”. Showing ${shown.length} close match${shown.length > 1 ? "es" : ""}${label}.`
+    : (terms.length || F!=="all" || TH) ? `${shown.length} of ${E.length} pieces${label}${terms.length?` matching “${input.value.trim()}”`:""}` : `${E.length} pieces, newest first`;
+  if(!shown.length){
+    list.innerHTML = `<div class="empty"><p>No pieces match “${esc(input.value.trim())}”${esc(label)}. Try a last name, an institution, or a topic such as thrombectomy.</p><button type="button" class="cp" id="clear">Clear search and filters</button></div>`;
+    return;
+  }
+  const years = [...new Set(shown.map(e=>e.y))];
+  list.innerHTML = years.map(y => `<section class="yr" aria-label="${y}"><h2>${y}</h2><div class="items">${shown.filter(e=>e.y===y).map(card).join("")}</div></section>`).join("");
+}
+
+
+const lastOf = n => { const tk = String(n).replace(/[“”"(].*?[”")]/g," ").trim().split(/\s+/); let l = tk[tk.length-1]; if(/^(jr|sr|ii|iii)\.?$/i.test(l) && tk.length > 1) l = tk[tk.length-2]; return norm(l); };
+const PPL = new Map();
+if(D.people){
+  for(const e of E) for(const p of e.people){
+    if(p.role === "co-author") continue;
+    const k = pkey(p.name), nm = String(p.name).split(",")[0].trim();
+    if(!PPL.has(k)) PPL.set(k, {k, name:nm, affil:"", country:p.country || "", inst:p.inst || "", pieces:[]});
+    const o = PPL.get(k);
+    if(nm.length > o.name.length) o.name = nm;
+    if(!o.affil && p.affil) o.affil = p.affil;
+    if(!o.country && p.country) o.country = p.country;
+    if(!o.pieces.includes(e)) o.pieces.push(e);
+  }
+  for(const o of PPL.values()){ o.last = lastOf(o.name); o.id = "person-" + o.k.replace(/\s+/g,"-").replace(/[^a-z0-9-]/g,""); o.hay = norm([o.name,aliasesOf(o.name),o.affil,o.country,o.pieces.map(e=>e.title).join(" ")].join(" ")); prep(o); }
+}
+const ALLP = [...PPL.values()].sort((a,b) => a.last.localeCompare(b.last) || a.name.localeCompare(b.name));
+const NI = new Set(ALLP.map(p=>p.inst).filter(Boolean)).size, NC = new Set(ALLP.map(p=>p.country).filter(Boolean)).size;
+const where = p => { const a = p.affil || p.inst, c = p.country; if(!a) return c; if(!c || norm(a).endsWith(norm(c))) return a; return a + ", " + c; };
+function renderPeople(){
+  const words = terms.filter(t => t.length > 1 && !STOP.has(t));
+  hterms = words.length ? words : terms;
+  const inScope = p => (F==="all" || p.pieces.some(e=>e.series===F)) && (!C || p.country===C);
+  let ps = ALLP.filter(p => inScope(p) && (!terms.length || terms.every(t => has(p, t))));
+  let PFZ = null;
+  if(!ps.length && terms.length){
+    const ws = terms.filter(t => !STOP.has(t)), fm = new Map();
+    const near = ws.length ? ALLP.filter(p => { if(!inScope(p)) return false; const h = fuzzyHits(p, ws); if(h) fm.set(p.id, h); return !!h; }) : [];
+    if(near.length){ ps = near; PFZ = fm; }
+  }
+  const hbase = hterms;
+  const filtered = ps.length !== ALLP.length;
+  count.textContent = PFZ ? `No exact match for “${input.value.trim()}”. Showing ${ps.length} close match${ps.length > 1 ? "es" : ""}.`
+    : filtered ? `${ps.length} of ${ALLP.length} investigators` : `${ALLP.length} investigators, A to Z`;
+  const cc = {}; ALLP.forEach(p => { if(p.country) cc[p.country] = (cc[p.country]||0) + 1; });
+  const ctry = Object.entries(cc).sort((a,b) => b[1]-a[1] || a[0].localeCompare(b[0]));
+  const letters = [...new Set(ps.map(p => p.last[0].toUpperCase()))];
+  let h = `<div class="phead"><h2>People</h2><p>${ALLP.length} investigators from ${NI} institutions in ${NC} countries. Select a title to go to that piece.</p></div>`;
+  h += `<div class="ctry" role="group" aria-label="Country"><button type="button" data-c="" aria-pressed="${!C}">All countries<span>${ALLP.length}</span></button>${ctry.map(([c,n]) => `<button type="button" data-c="${esc(c)}" aria-pressed="${C===c}">${esc(c)}<span>${n}</span></button>`).join("")}</div>`;
+  h += `<div class="az" role="group" aria-label="Jump to letter">${letters.map(l => `<button type="button" data-az="${l}">${l}</button>`).join("")}</div>`;
+  if(!ps.length){
+    h += `<div class="empty"><p>${input.value.trim() ? `No investigators match “${esc(input.value.trim())}”. Try a last name, an institution or a country.` : "No investigators match these filters."}</p><button type="button" class="cp" id="clear">Clear search and filters</button></div>`;
+  } else {
+    h += `<div class="pgrid">` + letters.map(l => `<h3 class="letter" id="az-${l.toLowerCase()}">${l}</h3>` + ps.filter(p => p.last[0].toUpperCase()===l).map(p => (hterms = PFZ && PFZ.has(p.id) ? PFZ.get(p.id) : hbase, `<article class="person" id="${esc(p.id)}"><h3>${hl(p.name)}${p.pieces.length>1?`<span class="n">${p.pieces.length} pieces</span>`:""}</h3><p class="pa">${hl(where(p))}</p><ul>${p.pieces.map(e => `<li><a href="#${esc(e.slug)}"><span>${esc(e.md+", "+e.y)}</span>${esc(e.title)}</a></li>`).join("")}</ul></article>`)).join("")).join("") + `</div>`;
+  }
+  $("people").innerHTML = h;
+}
+let FL = null;
+function flashEl(el){ el.style.animationDelay = ""; el.classList.remove("hit"); void el.offsetWidth; el.classList.add("hit"); FL = {id: el.id, t: performance.now()}; }
+function reflash(){
+  if(!FL) return;
+  const dt = performance.now() - FL.t;
+  if(dt > 2400){ FL = null; return; }
+  const el = document.getElementById(FL.id);
+  if(el && !el.classList.contains("hit")){ el.style.animationDelay = `-${Math.round(dt)}ms`; el.classList.add("hit"); }
+}
+function render(){
+  if(D.people && VIEW === "people"){
+    phrase = norm(input.value.trim()).replace(/\s+/g," ");
+    terms = phrase.split(" ").filter(Boolean);
+    renderPeople();
+  } else renderPieces();
+  reflash();
+}
+function setView(v){
+  if(!D.people) v = "pieces";
+  VIEW = v;
+  list.hidden = v === "people";
+  $("people").hidden = v !== "people";
+  document.querySelectorAll(".tab").forEach(b => b.setAttribute("aria-pressed", String(b.dataset.view === v)));
+  input.placeholder = v === "people" ? "Search a name or institution" : "Search a name or topic";
+  document.querySelectorAll(".chips [data-f]").forEach(b => {
+    const s = b.querySelector("span"); if(!s) return;
+    if(!b.dataset.np) b.dataset.np = s.textContent;
+    s.textContent = v === "people" ? (b.dataset.f === "all" ? ALLP.length : ALLP.filter(p => p.pieces.some(e => e.series === b.dataset.f)).length) : b.dataset.np;
+  });
+  if((location.hash === "#people" || location.hash === "#pieces") && location.hash !== "#" + v){ try { history.replaceState(null, "", "#" + v); } catch(_) {} }
+  render();
+}
+function toBar(){ const y = $("bartop").getBoundingClientRect().top + scrollY; scrollTo({top: y, behavior: reduce ? "auto" : "smooth"}); }
+function setF(f){
+  F = f;
+  document.querySelectorAll("[data-f]").forEach(b => b.setAttribute("aria-pressed", String(b.dataset.f===f || (f==="all" && false))));
+  document.querySelectorAll('.chips [data-f="all"]').forEach(b => b.setAttribute("aria-pressed", String(f==="all")));
+  render();
+}
+
+function go(slug, flash){
+  if(!slug) return;
+  if(slug === "people" || slug === "pieces"){ setView(slug); toBar(); return; }
+  if(slug.startsWith("person-") && D.people){
+    if(!ALLP.some(p => p.id === slug)) return;
+    if(VIEW !== "people") setView("people");
+    if(!document.getElementById(slug)){ input.value = ""; C = ""; setF("all"); }
+    const pe = document.getElementById(slug);
+    pe.scrollIntoView({block:"start", behavior: reduce ? "auto" : "smooth"});
+    if(flash !== false) flashEl(pe);
+    return;
+  }
+  if(VIEW !== "pieces" && E.some(e => e.slug === slug)) setView("pieces");
+  let el = document.getElementById(slug);
+  if(!el || !el.classList.contains("entry")){
+    if(!E.some(e=>e.slug===slug)) return;
+    input.value = ""; TH = ""; setF("all"); el = document.getElementById(slug);
+  }
+  el.scrollIntoView({block:"start", behavior: reduce ? "auto" : "smooth"});
+  if(flash !== false) flashEl(el);
+}
+
+const tmin = Math.min(...E.map(e=>e.t)), tmax = Math.max(...E.map(e=>e.t));
+const dmin = new Date(tmin), dmax = new Date(tmax);
+const LONG = (tmax - tmin) > 730 * 864e5;
+const T0 = Date.UTC(dmin.getUTCFullYear(), dmin.getUTCMonth() - 1, 1);
+const T1 = LONG ? Date.UTC(dmax.getUTCFullYear() + 1, 0, 1) : Date.UTC(dmax.getUTCFullYear(), dmax.getUTCMonth() + 2, 1);
+const INK = "rgba(255,255,255,.85)", GRID = "rgba(255,255,255,.26)";
+function draw(){
+  const W = sv.clientWidth, H = sv.clientHeight;
+  if(!W || !H) return;
+  const px = 6, axis = 26, top = D.isc ? 22 : 8;
+  const x = t => px + (t - T0) / (T1 - T0) * (W - 2*px);
+  const laneH = (H - axis - top) / ORDER.length;
+  const cy = i => top + laneH * (i + .5);
+  let g = "";
+  if(LONG){
+    for(let y = new Date(T0).getUTCFullYear(); y < new Date(T1).getUTCFullYear(); y++){
+      const a = Math.max(T0, Date.UTC(y,0,1)), b = Math.min(T1, Date.UTC(y+1,0,1));
+      if(a > T0) g += `<line x1="${x(a)}" x2="${x(a)}" y1="4" y2="${H-axis+4}" stroke="${GRID}"/>`;
+      g += `<text x="${(x(a)+x(b))/2}" y="${H-6}" text-anchor="middle" fill="${INK}" font-size="13" font-weight="600">${y}</text>`;
+    }
+  } else {
+    const months = [];
+    for(let t = T0; t < T1; ){ const d = new Date(t); months.push(t); t = Date.UTC(d.getUTCFullYear(), d.getUTCMonth()+1, 1); }
+    const step = Math.max(1, Math.ceil(months.length * 64 / W));
+    let shownYear = null;
+    months.forEach((t,i) => {
+      const d = new Date(t), X = x(t), mo = d.getUTCMonth(), yr = d.getUTCFullYear();
+      if(i) g += `<line x1="${X}" x2="${X}" y1="${mo===0?4:top}" y2="${H-axis+4}" stroke="${mo===0?GRID:"rgba(255,255,255,.12)"}"/>`;
+      if(i % step === 0 && X + 60 < W){
+        const withYear = yr !== shownYear; shownYear = yr;
+        g += `<text x="${X+4}" y="${H-6}" fill="${INK}" font-size="13" font-weight="${withYear?700:500}">${MON[mo]}${withYear?" "+yr:""}</text>`;
+      }
+    });
+  }
+  ORDER.forEach((s,i) => { g += `<line x1="${px}" x2="${W-px}" y1="${cy(i)}" y2="${cy(i)}" stroke="rgba(255,255,255,.16)"/>`; });
+  if(D.isc && W >= 520) for(let y = new Date(T0).getUTCFullYear(); y <= new Date(T1).getUTCFullYear(); y++){
+    const t = Date.UTC(y,1,7); if(t < T0 || t > T1) continue;
+    const X = x(t);
+    g += `<text x="${X}" y="12" text-anchor="middle" fill="rgba(255,255,255,.8)" font-size="12.5">ISC</text><line x1="${X}" x2="${X}" y1="15" y2="${top-2}" stroke="rgba(255,255,255,.5)"/>`;
+  }
+  const bw = W < 520 ? 2.5 : 3.5, bh = laneH * .72;
+  const marks = [...E].sort((a,b)=> ORDER.indexOf(a.series) - ORDER.indexOf(b.series));
+  for(const e of marks){
+    const X = x(e.t), Y = cy(ORDER.indexOf(e.series)), S = SER[e.series];
+    let shape;
+    if(S.shape==="bar") shape = `<rect class="m" x="${X-bw/2}" y="${Y-bh/2}" width="${bw}" height="${bh}" rx="1" fill="${S.mark}"/>`;
+    else if(S.shape==="dot") shape = `<circle class="m" cx="${X}" cy="${Y}" r="7.5" fill="${S.mark}" stroke="rgba(0,0,0,.35)" stroke-width="1"/>`;
+    else shape = `<rect class="m" x="${X-6}" y="${Y-6}" width="12" height="12" transform="rotate(45 ${X} ${Y})" fill="${S.mark}" stroke="rgba(0,0,0,.3)" stroke-width="1"/>`;
+    g += `<a href="#${esc(e.slug)}" data-s="${esc(e.slug)}" aria-label="${esc(e.long+": "+e.title)}"><title>${esc(e.long+": "+e.title)}</title><rect x="${X-7}" y="${Y-laneH/2}" width="14" height="${laneH}" fill="transparent"/>${shape}</a>`;
+  }
+  sv.innerHTML = g;
+  render();
+}
+function drawMap(){
+  if(!D.map) return;
+  $("tmap").hidden = false;
+  const years = [...new Set(E.map(e=>e.y))].sort((a,b)=>a-b);
+  const grid = $("tgrid");
+  grid.style.setProperty("--ny", years.length);
+  const rows = D.themes.map(th => [th, E.filter(e => e.themes.includes(th))]).filter(r => r[1].length).sort((a,b) => b[1].length - a[1].length);
+  let h = `<span class="hd lab">Topic</span>` + years.map(y=>`<span class="hd">${y}</span>`).join("") + `<span class="hd n">All</span>`;
+  for(const [th, es] of rows){
+    h += `<button type="button" class="tl-btn" data-th="${esc(th)}" aria-pressed="false">${esc(th)}</button>`;
+    h += years.map(y => `<div class="tcell">${es.filter(e=>e.y===y).sort((a,b)=>a.t-b.t).map(e=>`<a class="u s-${e.series}" href="#${esc(e.slug)}" data-s="${esc(e.slug)}" title="${esc(e.long+": "+e.title)}" aria-label="${esc(e.long+": "+e.title)}"></a>`).join("")}</div>`).join("");
+    h += `<span class="tot">${es.length}</span>`;
+  }
+  grid.innerHTML = h;
+  grid.addEventListener("click", ev => {
+    const b = ev.target.closest(".tl-btn");
+    if(!b) return;
+    TH = (TH === b.dataset.th) ? "" : b.dataset.th;
+    if(VIEW !== "pieces") setView("pieces"); else render();
+  });
+}
+drawMap();
+const ro = new ResizeObserver(draw);
+ro.observe($("strip"));
+
+sv.addEventListener("pointerover", ev => { const a = ev.target.closest("a[data-s]"); if(a) readout.textContent = a.getAttribute("aria-label"); });
+sv.addEventListener("focusin", ev => { const a = ev.target.closest("a[data-s]"); if(a) readout.textContent = a.getAttribute("aria-label"); });
+input.addEventListener("input", render);
+document.addEventListener("keydown", ev => { if(ev.key==="/" && document.activeElement!==input && !ev.metaKey && !ev.ctrlKey){ ev.preventDefault(); input.focus(); } });
+document.querySelectorAll("[data-f]").forEach(b => b.addEventListener("click", () => {
+  const f = (b.closest(".series") && F===b.dataset.f) ? "all" : b.dataset.f;
+  setF(f);
+  if(b.closest(".series")) toBar();
+}));
+document.querySelectorAll(".tab").forEach(b => b.addEventListener("click", () => { const h = "#" + b.dataset.view; if(location.hash === h) go(b.dataset.view); else location.hash = h; }));
+document.addEventListener("click", ev => { const a = ev.target.closest('a[href^="#"]'); if(a && a.getAttribute("href") === location.hash){ ev.preventDefault(); go(decodeURIComponent(location.hash.slice(1))); } });
+$("people").addEventListener("click", ev => {
+  const c = ev.target.closest("[data-c]");
+  if(c){ C = c.dataset.c; render(); return; }
+  const az = ev.target.closest("[data-az]");
+  if(az){ const el = document.getElementById("az-" + az.dataset.az.toLowerCase()); if(el) el.scrollIntoView({behavior: reduce ? "auto" : "smooth"}); return; }
+  if(ev.target.closest("#clear")){ input.value = ""; C = ""; setF("all"); input.focus(); return; }
+  const pl = ev.target.closest(".person li a");
+  if(pl){ try { history.replaceState(null, "", "#" + pl.closest(".person").id); } catch(_) {} }
+});
+list.addEventListener("click", ev => {
+  const tag = ev.target.closest(".tag");
+  if(tag){ input.value = tag.textContent; render(); toBar(); return; }
+  if(ev.target.closest("#clear")){ input.value = ""; TH = ""; setF("all"); input.focus(); return; }
+  const ci = ev.target.closest(".cp[data-cite]");
+  if(ci){
+    const e = E.find(x => x.slug === ci.dataset.cite), text = citeOf(e);
+    const done = () => { ci.textContent = "Citation copied"; setTimeout(()=>{ ci.textContent = "Cite"; }, 1800); };
+    const fail = () => { const i = document.createElement("textarea"); i.className = "cpx cit"; i.readOnly = true; i.value = text; i.rows = 3; i.setAttribute("aria-label","Citation"); ci.replaceWith(i); i.select(); };
+    try { navigator.clipboard.writeText(text).then(done, fail); } catch(_) { fail(); }
+    return;
+  }
+  const cp = ev.target.closest(".cp[data-slug]");
+  if(cp){
+    const url = (SITE_URL || location.href.split("#")[0]) + "#" + cp.dataset.slug;
+    const done = () => { cp.textContent = "Link copied"; setTimeout(()=>{ cp.textContent = "Copy link"; }, 1800); };
+    const fail = () => { const i = document.createElement("input"); i.className = "cpx"; i.readOnly = true; i.value = url; i.setAttribute("aria-label","Link to this entry"); cp.replaceWith(i); i.select(); };
+    try { navigator.clipboard.writeText(url).then(done, fail); } catch(_) { fail(); }
+  }
+});
+addEventListener("hashchange", () => go(decodeURIComponent(location.hash.slice(1))));
+const fq = $("fq");
+if(fq){
+  $("find").addEventListener("submit", ev => {
+    ev.preventDefault();
+    input.value = fq.value.trim(); TH = "";
+    if(VIEW !== "pieces") setView("pieces");
+    setF("all");
+    fq.blur();
+    toBar();
+  });
+  $("fall").addEventListener("click", () => { input.value = ""; fq.value = ""; TH = ""; C = ""; setF("all"); });
+}
+const dets = [...document.querySelectorAll(".thanks details")];
+addEventListener("beforeprint", () => dets.forEach(d => { d.dataset.was = d.open ? "1" : ""; d.open = true; }));
+addEventListener("afterprint", () => dets.forEach(d => { d.open = d.dataset.was === "1"; }));
+const barEl = document.querySelector(".bar");
+const pad = () => { const st = getComputedStyle(barEl).position === "sticky"; document.documentElement.style.scrollPaddingTop = (st ? barEl.offsetHeight + 14 : 16) + "px"; };
+try { new ResizeObserver(pad).observe(barEl); } catch(_) {}
+addEventListener("resize", pad);
+const pb = $("printbtn");
+let topLevel = false; try { topLevel = window.self === window.top; } catch(_) {}
+if(topLevel){ pb.hidden = false; pb.addEventListener("click", () => window.print()); }
+pad();
+render();
+if(location.hash) requestAnimationFrame(() => go(decodeURIComponent(location.hash.slice(1))));
+
+/* ---- next session -------------------------------------------------
+   Upcoming vs held is decided when the page is viewed, not when it is
+   built, so the Register button goes away by itself once the session ends.
+   e.register  optional URL - public registration page, shown only while
+               upcoming; never written into the calendar file
+   e.url       recording, added once it is posted
+   e.time      optional "HH:MM" plus e.tz                               */
+const NEXTBOX = document.getElementById("next");
+function longDate(iso){
+  const [y,m,d] = iso.split("-").map(Number);
+  return new Date(Date.UTC(y, m-1, d)).toLocaleDateString("en-US", {timeZone:"UTC", month:"long", day:"numeric", year:"numeric"});
+}
+function showTimes(e){
+  const stop = endsAt(e);
+  if (stop == null) return "";
+  const start = stop - (Number(e.durationMinutes)||60)*60000;
+  const zones = [["America/New_York","ET"],["America/Los_Angeles","PT"],["Europe/London","UK"]];
+  const rows = zones.map(([zone,region]) => {
+    const fmt = new Intl.DateTimeFormat("en-US",{timeZone:zone,hour:"numeric",minute:"2-digit",hour12:true});
+    const format = n => fmt.format(n).replace(/\s+/g," ");
+    const startText = format(start), stopText = format(stop);
+    const range = (startText.slice(-2) === stopText.slice(-2) ? startText.slice(0,-3) : startText) + "–" + stopText;
+    const zoneName = new Intl.DateTimeFormat("en-GB",{timeZone:zone,timeZoneName:"short"}).formatToParts(start).find(p => p.type === "timeZoneName").value;
+    const label = region === "UK" ? zoneName : region;
+    const iso = new Intl.DateTimeFormat("sv-SE",{timeZone:zone,day:"2-digit",month:"2-digit",year:"numeric"}).format(start);
+    const date = iso === e.date ? "" : new Intl.DateTimeFormat("en-US",{timeZone:zone,month:"short",day:"numeric"}).format(start)+" · ";
+    return '<span>'+esc(date + range + " " + label)+'</span>';
+  });
+  return '<div class="ntimes">'+rows.join("")+'</div>';
+}
+function renderNext(){
+  if(!NEXTBOX) return;
+  const seminars = D.entries.filter(e => e.series === "seminar");
+  const up = seminars.filter(isUpcoming).sort((a,b) => a.date.localeCompare(b.date));
+  const past = seminars.filter(e => !isUpcoming(e)).sort((a,b) => a.date > b.date ? -1 : 1);
+  const e = up[0] || past[0];
+  if(!e){ NEXTBOX.hidden = true; return; }
+  const coming = !!up[0];
+  const ppl = e.people.length
+    ? `<ul class="nppl">${e.people.map(p => `<li><b>${esc(p.name)}</b>${p.affil ? ", " + esc(p.affil) : ""}</li>`).join("")}</ul>`
+    : "";
+  const act = coming
+    ? (e.register ? `<a class="nreg" href="${esc(e.register)}" target="_blank" rel="noopener">Register</a>` : "")
+    : (e.url ? `<a class="nreg" href="${esc(e.url)}" target="_blank" rel="noopener">Watch the recording${e.minutes ? ", " + e.minutes + " min" : ""}</a>` : "");
+  NEXTBOX.innerHTML = `<div class="ncard">
+    <div>
+      <p class="nlab">${coming ? "Next seminar" : "Most recent seminar"}</p>
+      <p class="nwhen"><i aria-hidden="true"></i>${esc(longDate(e.date))}</p>
+      ${showTimes(e)}
+    </div>
+    <div>
+      <h2 id="next-h">${esc(e.title)}</h2>
+      ${ppl}
+      <p class="nsum">${esc(e.summary)}</p>
+      <div class="nfoot">${act}${seminarLinks(e)}<a class="nics" href="stroke-bridge.ics">Download seminar calendar (.ics)</a></div>
+      ${coming ? "" : `<p class="nwait">The next seminar will be announced here.</p>`}
+    </div>
+  </div>`;
+  NEXTBOX.hidden = false;
+  /* Sessions already scheduled beyond the one in the card. Without this the
+     page shows only the soonest and the rest are invisible. */
+  const rest = up.slice(1);
+  if(rest.length){
+    NEXTBOX.insertAdjacentHTML("beforeend",
+      `<div class="nalso"><p class="nlab">Also scheduled</p><ul>${rest.map(x =>
+        `<li><b>${esc(longDate(x.date))}</b> \u2014 ${esc(x.title)}${seminarLinks(x)}</li>`).join("")}</ul></div>`);
+  }
+}
+// Keep an already-open tab accurate when a timed seminar ends.
+let bannerTimer;
+function syncBanner(){
+  clearTimeout(bannerTimer);
+  renderNext();
+  const now=Date.now();
+  const ends=D.entries.filter(e=>e.series==="seminar").map(endsAt).filter(t=>t!=null && t>now);
+  if(ends.length) bannerTimer=setTimeout(syncBanner,Math.min(2147480000,Math.max(1,Math.min(...ends)-now)));
+}
+syncBanner();
+window.addEventListener("pageshow",syncBanner);
+document.addEventListener("visibilitychange",()=>{ if (!document.hidden) syncBanner(); });
+
+/* The counts printed in the markup are a build-time snapshot for crawlers and
+   for readers without JavaScript. Refresh them from the data on view. */
+(function refreshCounts(){
+  const nb = E.filter(e => e.series === "blog").length;
+  const ns = E.filter(e => e.series === "seminar").length;
+  const key = n => String(n).split(",")[0].replace(/[“”"(].*?[”")]/g, " ")
+    .normalize("NFD").replace(/[̀-ͯ]/g, "").toLowerCase()
+    .split(/[\s.]+/).filter(x => x.length > 1);
+  const pp = new Set(), ins = new Set(), ctry = new Set();
+  for(const e of E) for(const p of e.people){
+    const t = key(p.name); if(t.length) pp.add(t[0] + " " + t[t.length-1]);
+    if(p.inst) ins.add(p.inst.trim().toLowerCase());
+    if(p.country) ctry.add(p.country.trim().toLowerCase());
+  }
+  const set = (sel, v) => document.querySelectorAll(sel).forEach(n => n.textContent = v);
+  const t = document.querySelector(".tally");
+  if(t) t.innerHTML = `<b>${E.length}</b> pieces since May 2023, featuring <a class="plink" href="#people"><b>${pp.size}</b> investigators</a> from <b>${ins.size}</b> institutions in <b>${ctry.size}</b> countries.`;
+  set('.series button[data-f="blog"] .c', nb);
+  set('.series button[data-f="seminar"] .c', ns);
+  set('.chips button[data-f="all"] span', E.length);
+  set('.chips button[data-f="blog"] span', nb);
+  set('.chips button[data-f="seminar"] span', ns);
+})();
+}
+</script>
+</body>
+</html>

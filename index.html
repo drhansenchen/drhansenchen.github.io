@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Hansen Chen, PhD</title>
+<meta name="description" content="Hansen Chen, PhD, Department of Neurosurgery, Stanford University School of Medicine.">
+<style>
+@font-face{font-family:"Instrument Sans";src:url("fonts/InstrumentSans.ttf") format("truetype");font-weight:400 700;font-style:normal;font-display:swap}
+:root{color-scheme:light dark;
+--bg:light-dark(#ffffff,#131116);--ink:light-dark(#17141a,#f1edef);
+--muted:light-dark(#5d5862,#b5aeb7);--rule:light-dark(#e7e2e5,#2d2931);
+--band:light-dark(#a3132e,#5e0d1e);--link:light-dark(#a3132e,#ff8093);--marker:#ffe03d}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);
+font:16.5px/1.55 "Instrument Sans",system-ui,-apple-system,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;
+-webkit-font-smoothing:antialiased;display:flex;flex-direction:column;min-height:100vh}
+a{color:inherit}
+:focus-visible{outline:3px solid var(--marker);outline-offset:2px;border-radius:4px}
+.top{background:var(--band);color:#fff;padding:14px 0;font-size:15px}
+.wrap{max-width:720px;margin:0 auto;padding-inline:max(16px,5vw);width:100%}
+main{flex:1;padding-block:clamp(40px,9vw,88px)}
+h1{font-size:clamp(28px,5vw,40px);line-height:1.2;margin:0 0 10px}
+.lede{color:var(--muted);margin:0 0 34px;font-size:17px}
+.card{display:block;border:1px solid var(--rule);border-radius:14px;padding:20px 22px;text-decoration:none}
+.card:hover{border-color:var(--link)}
+.card .k{font-size:13px;letter-spacing:.06em;text-transform:uppercase;color:var(--muted);font-weight:600;display:flex;align-items:center;gap:8px}
+.card .k i{width:10px;height:10px;border-radius:50%;background:var(--marker);border:1.5px solid light-dark(#7a5a00,#ffe03d);flex:none}
+.card h2{margin:8px 0 6px;font-size:21px;line-height:1.3}
+.card p{margin:0;color:var(--muted);font-size:15.5px}
+.card .go{display:inline-block;margin-top:12px;color:var(--link);font-weight:600;font-size:15px}
+footer{border-top:1px solid var(--rule);padding-block:22px;color:var(--muted);font-size:14.5px}
+footer nav a{margin-right:16px}
+</style>
+</head>
+<body>
+<div class="top"><div class="wrap"><b>Hansen Chen, PhD</b> &nbsp;&middot;&nbsp; Instructor, Department of Neurosurgery, Stanford University School of Medicine</div></div>
+<main class="wrap">
+  <h1>Hansen Chen</h1>
+  <p class="lede">Stroke and blood&ndash;brain barrier research at Stanford.</p>
+  <a class="card" href="stroke-bridge/">
+    <p class="k"><i aria-hidden="true"></i>Stroke Bridge Seminar &amp; Blogging Stroke</p>
+    <h2>Interviews, reports and seminars for <i>Stroke</i></h2>
+    <p>Author interviews, conference reports and commentaries for the journal&rsquo;s blog, and the live seminar series I host. Every entry links to the original article or recording.</p>
+    <span class="go">Open &rarr;</span>
+  </a>
+</main>
+<footer><div class="wrap">
+  <nav><a href="https://profiles.stanford.edu/hansen-chen">Stanford Profiles</a><a href="https://orcid.org/0000-0001-9506-6894">ORCID</a><a href="https://x.com/Chenhsbbb">X @Chenhsbbb</a></nav>
+  <p>This is a personal academic website maintained by Hansen Chen. The views and summaries expressed here are his own and do not necessarily reflect those of <i>Stroke</i>, the American Heart Association, or Stanford University.</p>
+</div></footer>
+</body>
+</html>
